@@ -1,0 +1,310 @@
+# The Eighth Book — a seed cosmology for the RToC fanfic.
+# The engine treats the books as jurisdictions, not as one religion in costumes.
+# Traditions remain exactly dao / buddha / christ. The extra roles are voices,
+# not a fourth tradition.
+
+[meta]
+name = "The Eighth Book"
+version = "0.1.0"
+central_line = "Nothing belongs to me; everything is worthy of my care."
+chinese = "道可道，非常道。"
+premise = "The Head Realm runs on names. The eighth book removes them."
+warning = "The books are jurisdictions, not decorations. Do not merge the traditions."
+
+[lexicon]
+
+cliche = [
+  "ancient wisdom",
+  "cosmic dance",
+  "dance of the cosmos",
+  "eternal tapestry",
+  "tapestry of existence",
+  "in the grand scheme",
+  "whispers of the universe",
+  "the universe whispers",
+  "journey of the soul",
+  "everything happens for a reason",
+  "we are all one",
+  "all paths lead",
+  "many names for the same",
+  "same light",
+  "one truth",
+  "veil of reality",
+  "boundless tapestry",
+  "mystical union of all religions",
+  "the secret of the universe",
+  "energy of the cosmos",
+]
+
+abstract_words = [
+  "truth", "wisdom", "eternity", "eternal", "essence", "oneness", "infinity",
+  "transcendence", "consciousness", "beingness", "universal", "cosmic",
+  "soul", "destiny", "purpose", "meaning", "enlightenment", "awakening",
+]
+
+concrete_words = [
+  "jar", "glass", "cup", "water", "rain", "river", "sea", "ocean", "sky", "star",
+  "stone", "sand", "salt", "dust", "leaf", "tree", "mud", "lotus", "fire", "light",
+  "dark", "moon", "tide", "hand", "hands", "eye", "mouth", "heart", "bone", "blood",
+  "bread", "cross", "tomb", "road", "door", "wall", "floor", "clock", "wheel", "raft",
+  "string", "note", "chord", "throat", "field", "cell", "wound", "medicine", "father",
+  "child", "feet", "shore", "spring", "valley", "pond", "grain", "block", "crack",
+  "ledger", "label", "case", "glove", "page", "margin", "rib", "sternum", "skull",
+  "sword", "name", "scab", "shelf", "museum", "flame", "wing", "message", "scroll",
+  "room", "cage", "chain", "window", "bone", "stone", "shelf", "glass", "case",
+  "tweezers", "knife", "grass", "reed", "oak", "ditch", "root", "chest", "bowl",
+  "angel", "coat", "gold", "flood", "gift", "guest", "knot", "rope", "gate", "chair",
+  "lid", "floor", "house", "steel", "platform", "load",
+]
+
+forms = ["quatrain_refrain"]
+
+refrains = [
+  "Nothing belongs to me; everything is lent.",
+  "The name comes off; the thing remains.",
+  "I am the margin where the world is read.",
+  "Peace to all phenomena; the door is not mine.",
+  "Guest of everything, owner of none.",
+  "I carry what was lent, and give it back.",
+  "The ledger has no page for me.",
+  "I leave the light I found, and keep no name.",
+  "Eden, Earth, Firmament: I am a scroll.",
+  "The jar is empty. The light was never mine.",
+  "What I was given, I was given as bread.",
+  "I came with empty hands; I leave with open ones.",
+]
+
+[roles.cosmos]
+name = "The Head Realm"
+claim = "A skull that stores worlds: bone sky, grey fields, ledgers, and a palace of glass cases."
+danger = "It is not a person and does not owe the Translator a welcome."
+
+[roles.tourist]
+name = "The Translator"
+claim = "A temporary reader carried through the Head Realm: a guest, not a proprietor."
+paradox = "He translated the book that refuses translation. The book reads him back."
+practice = ["translate", "notice", "refuse ownership", "care without grasping", "leave"]
+images = ["margin", "footnote", "page", "rib", "ledger", "road", "open hand", "borrowed ground"]
+forbidden = ["the Translator owns the world", "the Translator is a god", "the Translator resolves every religion"]
+
+[roles.owner]
+name = "The Owner of Nothing"
+claim = "The realization that nothing is possessed, and therefore everything can be cared for."
+paradox = "You do not have to own something to care for it."
+practice = ["carry lightly", "give", "return", "love without possessing"]
+images = ["jar", "loan", "open hand", "cracked cup", "borrowed light"]
+forbidden = ["ownership is the goal", "detachment means indifference"]
+
+[roles.witness]
+name = "The Witness"
+claim = "The Head Realm becoming briefly able to look at itself."
+paradox = "The eye is made of what it sees, and the seen thing is never the same."
+practice = ["see", "name", "refuse false comfort", "keep the disagreement"]
+images = ["eye", "horizon", "mirror", "salt", "bone sky", "moon"]
+
+[roles.prophet]
+name = "The Prophet"
+claim = "A voice that claims Eden, Earth, and the Firmament for the God who made them."
+paradox = "The more he speaks for the Lord, the less of his own name remains."
+practice = ["announce", "bless", "refuse ownership", "carry the margin", "do not command"]
+images = ["angel", "door", "firmament", "scroll", "margin", "light", "wing", "message"]
+forbidden = [
+  "the prophet owns the world",
+  "the prophet is a bigger cultivator",
+  "the Lord is a sect ancestor",
+]
+danger = "A prophet who is obeyed becomes a throne."
+
+[roles.king]
+name = "The Future King"
+claim = "The keeper of the cycle, the taxidermist of Enders, the Fate Supreme Deity who labels every case."
+paradox = "He owns every future except the one that has no name."
+practice = ["catalogue", "label", "withdraw", "wear white gloves", "refuse attention"]
+images = ["glass case", "white glove", "blank label", "museum", "palace", "scalpel", "relic", "closed door"]
+forbidden = [
+  "the Future King owns the Tao",
+  "the Future King is a bigger cultivator",
+  "the Future King can name the unnamed",
+]
+danger = "Attention is naming. If he looks too long, the book names him."
+
+[roles.guide]
+name = "The Nameless Guest"
+claim = "The previous Eighth, who carried the Tao Te Ching in a failed cycle and chose to be forgotten."
+paradox = "She teaches by refusing to be remembered."
+practice = ["warn", "disappear", "wear other people's titles", "leave before the answer"]
+images = ["coat of covers", "wrong title", "folded map", "empty sleeve", "borrowed face", "thread"]
+forbidden = ["the Guide is a master", "the Guide wants a student", "the Guide can be indexed"]
+
+[stages.nothing]
+name = "The Unindexed"
+symbol = "∅"
+order = 0
+question = "What is there before the ledger has a page for it?"
+images = ["blank label", "empty case", "margin before ink", "unlit dark", "door without a wall", "silence before the ledger"]
+affordances = ["negation that is not threat", "permission", "unclaimed dark", "a page left open"]
+
+[stages.strings]
+name = "The First Reading"
+symbol = "∿"
+order = 1
+question = "What if the smallest thing is a word being read?"
+images = ["plucked string", "chord", "field", "note", "vibration", "borrowed throat", "first line"]
+affordances = ["music before instruments", "one note splitting into many", "shape that is held by rhythm"]
+
+[stages.cosmos]
+name = "The Head Realm"
+symbol = "✦"
+order = 2
+question = "How does a skull become large enough to hold a world?"
+images = ["bone sky", "grey field", "ledger", "palace", "glass case", "white glove", "pale sun", "stone platform"]
+affordances = ["indifference that is not cruelty", "distance", "patience", "the cataloguing gaze"]
+
+[stages.life]
+name = "The Killing and Plundering"
+symbol = "◉"
+order = 3
+question = "What happens when the world's dao is measured by what it can take?"
+images = ["sword", "spiritual root", "tweezers", "blood", "wound", "pill furnace", "red door", "necklace of teeth"]
+affordances = ["hunger as address", "the world resisting a hand", "a horizon looking back"]
+
+[stages.divine]
+name = "The Three Jurisdictions"
+symbol = "☰"
+order = 4
+question = "Is the ground of being a person who speaks, a way that does not, or a fire that goes out?"
+images = ["river", "valley", "wheel", "lotus", "raft", "cross", "stone", "father", "angel", "firmament", "scroll"]
+affordances = ["irreducible disagreement", "three distinct destinations", "address versus silence"]
+warning = "The three traditions are not one character in different clothes."
+
+[stages.vessel]
+name = "The Sacred Vessel"
+symbol = "🫙"
+order = 5
+question = "What can a temporary self carry without owning?"
+images = ["rib", "margin", "page", "jar", "crack", "glass", "sand", "cup", "water", "hands", "light", "loan"]
+affordances = ["holding lightly", "the crack that lets light through", "care without possession", "borrowed light"]
+
+[stages.return]
+name = "The Open Door"
+symbol = "↺"
+order = 6
+question = "Where does the borrowed thing go when the hands open?"
+images = ["rain", "sea", "sky", "shore", "note", "string", "fire", "road", "open hand", "white door", "angel"]
+affordances = ["recurrence", "release", "unknown destination", "no receipt"]
+
+# ---------------------------------------------------------------------------
+# Traditions. These must keep their disagreements visible.
+# ---------------------------------------------------------------------------
+
+[traditions.dao]
+name = "Daoism"
+short = "Dao"
+claim = "The Way is not a creator or a lord. It does not command, reward, or answer prayer."
+self = "The self is not a permanent owner; it is a pattern in the ten thousand things."
+destination = "Return to the Way without a self that owns the return."
+practice = ["wuwei", "settling", "not forcing", "emptying", "finding the low place"]
+images = ["river", "valley", "wheel", "uncarved block", "water", "mud", "spring"]
+disagreements = [
+  "does not posit a personal creator",
+  "does not address a lord in prayer",
+  "salvation is not a courtroom acquittal",
+]
+forbidden_merges = [
+  "the Dao is the Christian God under another name",
+  "the Way personally answers prayer",
+  "Daoist emptiness is the same as Buddhist nirvana",
+]
+
+[traditions.buddha]
+name = "Buddhism"
+short = "Buddha"
+claim = "Suffering arises with craving and clinging. Liberation is the end of that knot, not union with a creator."
+self = "There is no permanent, independent self to own or to lose."
+destination = "Nirvana: the fire goes out. Not a throne, not a return to a creator."
+practice = ["mindfulness", "letting go", "the middle way", "seeing impermanence", "compassion"]
+images = ["lotus", "raft", "fire", "thirst", "knot", "mud", "wound", "medicine"]
+disagreements = [
+  "does not teach a permanent self that returns to God",
+  "nirvana is not a place and not a personal heaven",
+  "the raft is abandoned after crossing",
+]
+forbidden_merges = [
+  "nirvana is the same as heaven",
+  "the Buddha is a mask of Christ",
+  "the self survives death unchanged",
+]
+
+[traditions.christ]
+name = "Christianity"
+short = "Christ"
+claim = "God is personal, speaks, and gives grace. Love, forgiveness, and return to the Lord are central."
+self = "The person is loved by God and called into relationship, not dissolved into an impersonal whole."
+destination = "Return to the Lord: a personal home, not an extinction of the self."
+practice = ["grace", "forgiveness", "love of neighbor", "repentance", "hope"]
+images = ["cross", "empty tomb", "father", "prodigal", "feet", "bread", "spirit", "stone", "angel", "firmament"]
+disagreements = [
+  "God is not an impersonal principle",
+  "grace is not a technique one performs",
+  "the destination is personal, not the extinction of the self",
+]
+forbidden_merges = [
+  "the Lord is merely the Dao with a face",
+  "nirvana and heaven are the same silence",
+  "grace is earned by emptying the self",
+]
+
+# ---------------------------------------------------------------------------
+# The disagreement graph. Each edge is a question the poems may hold open.
+# ---------------------------------------------------------------------------
+
+[[tensions]]
+id = "name"
+question = "Is the world a ledger of names or a field of empty phenomena?"
+dao = "The name that can be named is not the constant name."
+buddha = "A name is a heap of aggregates; there is no owner inside it."
+christ = "The Lord calls His creatures by name, and the name is loved."
+
+[[tensions]]
+id = "power"
+question = "Is power taking, emptying, or given?"
+dao = "The soft overcomes; the low place holds."
+buddha = "Power arises and passes; cling to it and it wounds."
+christ = "All power is lent; the Lord gives and takes."
+
+[[tensions]]
+id = "suffering"
+question = "Is suffering a knot of craving, a sign of separation, or a cross to carry?"
+dao = "Suffering comes from forcing the river."
+buddha = "Suffering comes from clinging to what cannot stay."
+christ = "Suffering is carried in love and is not the last word."
+
+[[tensions]]
+id = "destination"
+question = "Does the journey end in the Way, in extinguishment, or in a personal home?"
+dao = "Things return to the Way without a receipt."
+buddha = "The fire goes out; there is no one left to ask where the flame went."
+christ = "The child comes home to a father who runs to meet him."
+
+[[tensions]]
+id = "prophecy"
+question = "Who has the right to speak for the ground of being?"
+dao = "The Way does not speak; the one who speaks has already lost it."
+buddha = "A prophet is a name; a name is empty; do not cling to the messenger."
+christ = "The Lord speaks, sends, and calls a people to hear."
+
+[tone.plain]
+name = "plain"
+instruction = "Short sentences. No ornament that does not carry weight. Speak as if to one person."
+
+[tone.hymn]
+name = "hymn"
+instruction = "A repeatable refrain, a public voice, clean stresses, room for a congregation."
+
+[tone.oracle]
+name = "oracle"
+instruction = "Compressed, strange, and exact. No fog. The strangeness must be in the image, not the syntax."
+
+[tone.prophetic]
+name = "prophetic"
+instruction = "Declarative, public, and costly. Announce, do not argue. Every claim must name a concrete thing it puts at risk."

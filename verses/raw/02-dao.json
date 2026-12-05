@@ -1,0 +1,339 @@
+{
+  "poem": {
+    "shelf": "h1782-w1-s15-b0062-p098",
+    "lens": "dao",
+    "tone": "plain",
+    "refrain": "I came with empty hands; I leave with open ones.",
+    "stanzas": [
+      {
+        "scheme": "XAXA",
+        "lines": [
+          {
+            "text": "The note splits in two and the two become rain.",
+            "stage": "strings",
+            "tradition": null,
+            "rhyme": "EY1 N",
+            "refrain": false
+          },
+          {
+            "text": "Before the ledger, a margin of stone.",
+            "stage": "nothing",
+            "tradition": null,
+            "rhyme": "OW1 N",
+            "refrain": false
+          },
+          {
+            "text": "No case, no glass, no curator's glove.",
+            "stage": "nothing",
+            "tradition": null,
+            "rhyme": "AH1 V",
+            "refrain": false
+          },
+          {
+            "text": "A thought before the thinker was a bone.",
+            "stage": "nothing",
+            "tradition": null,
+            "rhyme": "OW1 N",
+            "refrain": false
+          }
+        ]
+      },
+      {
+        "scheme": "XAXA",
+        "lines": [
+          {
+            "text": "The sword has a name that is heavier than steel.",
+            "stage": "life",
+            "tradition": null,
+            "rhyme": "IY1 L",
+            "refrain": false
+          },
+          {
+            "text": "The hungry will call it a gift from the mud.",
+            "stage": "life",
+            "tradition": null,
+            "rhyme": "AH1 D",
+            "refrain": false
+          },
+          {
+            "text": "He takes with a knife, yet calls the wound his own.",
+            "stage": "life",
+            "tradition": null,
+            "rhyme": "OW1 N",
+            "refrain": false
+          },
+          {
+            "text": "A spiritual root is a fire in the blood.",
+            "stage": "life",
+            "tradition": null,
+            "rhyme": "AH1 D",
+            "refrain": false
+          }
+        ]
+      },
+      {
+        "scheme": "XAXA",
+        "lines": [
+          {
+            "text": "The way that can be spoken is not the stone.",
+            "stage": "divine",
+            "tradition": "dao",
+            "rhyme": "OW1 N",
+            "refrain": false
+          },
+          {
+            "text": "The soft grass survives when the hard stone is broken.",
+            "stage": "divine",
+            "tradition": "dao",
+            "rhyme": "OW1 K AH0 N",
+            "refrain": false
+          },
+          {
+            "text": "It does not command; it makes room for the new.",
+            "stage": "divine",
+            "tradition": "dao",
+            "rhyme": "UW1",
+            "refrain": false
+          },
+          {
+            "text": "The wheel turns on the space that was never spoken.",
+            "stage": "divine",
+            "tradition": "dao",
+            "rhyme": "OW1 K AH0 N",
+            "refrain": false
+          }
+        ]
+      },
+      {
+        "scheme": "ABAC",
+        "lines": [
+          {
+            "text": "The jar is a door that is learning to close.",
+            "stage": "vessel",
+            "tradition": null,
+            "rhyme": "OW1 S",
+            "refrain": false
+          },
+          {
+            "text": "The road was not mine, but the walking was real.",
+            "stage": "return",
+            "tradition": null,
+            "rhyme": "IY1 L",
+            "refrain": false
+          },
+          {
+            "text": "The door is a mouth that is learning to close.",
+            "stage": "return",
+            "tradition": null,
+            "rhyme": "OW1 S",
+            "refrain": false
+          },
+          {
+            "text": "I came with empty hands; I leave with open ones.",
+            "stage": "return",
+            "tradition": "refrain",
+            "rhyme": "AH1 N Z",
+            "refrain": true
+          }
+        ]
+      }
+    ],
+    "text": "The note splits in two and the two become rain.\nBefore the ledger, a margin of stone.\nNo case, no glass, no curator's glove.\nA thought before the thinker was a bone.\n\nThe sword has a name that is heavier than steel.\nThe hungry will call it a gift from the mud.\nHe takes with a knife, yet calls the wound his own.\nA spiritual root is a fire in the blood.\n\nThe way that can be spoken is not the stone.\nThe soft grass survives when the hard stone is broken.\nIt does not command; it makes room for the new.\nThe wheel turns on the space that was never spoken.\n\nThe jar is a door that is learning to close.\nThe road was not mine, but the walking was real.\nThe door is a mouth that is learning to close.\nI came with empty hands; I leave with open ones."
+  },
+  "critique": {
+    "total": 88.96,
+    "components": {
+      "emotional_resonance": 0.85,
+      "imagery": 0.915,
+      "musicality": 0.953,
+      "coherence": 0.94,
+      "economy": 0.77
+    },
+    "weights": {
+      "emotional_resonance": 0.25,
+      "imagery": 0.2,
+      "musicality": 0.2,
+      "coherence": 0.2,
+      "economy": 0.15
+    },
+    "penalties": [],
+    "line_scores": [
+      {
+        "line": 1,
+        "text": "The note splits in two and the two become rain.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 2,
+        "text": "Before the ledger, a margin of stone.",
+        "score": 0.73,
+        "reasons": [
+          "repeats stone"
+        ]
+      },
+      {
+        "line": 3,
+        "text": "No case, no glass, no curator's glove.",
+        "score": 0.79,
+        "reasons": []
+      },
+      {
+        "line": 4,
+        "text": "A thought before the thinker was a bone.",
+        "score": 0.63,
+        "reasons": []
+      },
+      {
+        "line": 5,
+        "text": "The sword has a name that is heavier than steel.",
+        "score": 0.79,
+        "reasons": []
+      },
+      {
+        "line": 6,
+        "text": "The hungry will call it a gift from the mud.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 7,
+        "text": "He takes with a knife, yet calls the wound his own.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 8,
+        "text": "A spiritual root is a fire in the blood.",
+        "score": 0.79,
+        "reasons": []
+      },
+      {
+        "line": 9,
+        "text": "The way that can be spoken is not the stone.",
+        "score": 0.57,
+        "reasons": [
+          "repeats stone"
+        ]
+      },
+      {
+        "line": 10,
+        "text": "The soft grass survives when the hard stone is broken.",
+        "score": 0.65,
+        "reasons": [
+          "repeats stone"
+        ]
+      },
+      {
+        "line": 11,
+        "text": "It does not command; it makes room for the new.",
+        "score": 0.63,
+        "reasons": []
+      },
+      {
+        "line": 12,
+        "text": "The wheel turns on the space that was never spoken.",
+        "score": 0.63,
+        "reasons": []
+      },
+      {
+        "line": 13,
+        "text": "The jar is a door that is learning to close.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 14,
+        "text": "The road was not mine, but the walking was real.",
+        "score": 0.63,
+        "reasons": []
+      },
+      {
+        "line": 15,
+        "text": "The door is a mouth that is learning to close.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 16,
+        "text": "I came with empty hands; I leave with open ones.",
+        "score": 0.78,
+        "reasons": []
+      }
+    ],
+    "weakest_line": {
+      "line": 9,
+      "text": "The way that can be spoken is not the stone.",
+      "score": 0.57,
+      "reasons": [
+        "repeats stone"
+      ]
+    },
+    "demands": [
+      "Line 9 is the weakest: “The way that can be spoken is not the stone.” — repeats stone. Replace it or cut it."
+    ],
+    "notes": [
+      "Strongest line: 3 — “No case, no glass, no curator's glove.”.",
+      "Concrete images: blood, bone, case, door, fire, gift, glass, glove.",
+      "The quatrains scan and the rhymes answer.",
+      "The draft is lean; few lines repeat themselves."
+    ]
+  },
+  "brief": {
+    "shelf": {
+      "hexagon": 1782,
+      "wall": 1,
+      "shelf": 15,
+      "book": 62,
+      "page": 98,
+      "label": "h1782-w1-s15-b0062-p098"
+    },
+    "seed": 13901159060836634267,
+    "lens": "dao",
+    "tone": "plain",
+    "voice": "tourist",
+    "form": "quatrain_refrain",
+    "refrain": "I came with empty hands; I leave with open ones.",
+    "arc": [
+      [
+        "nothing",
+        "strings"
+      ],
+      [
+        "cosmos",
+        "life"
+      ],
+      [
+        "divine"
+      ],
+      [
+        "vessel",
+        "return"
+      ]
+    ],
+    "images": [
+      "glass case",
+      "wound",
+      "margin before ink",
+      "red door",
+      "road",
+      "blood"
+    ],
+    "tensions": [
+      "destination"
+    ],
+    "instruction": "Write a poem from The Eighth Book: four quatrains, a refrain at the end.\nTone: plain. Short sentences. No ornament that does not carry weight. Speak as if to one person.\nVoice: The Translator. A temporary reader carried through the Head Realm: a guest, not a proprietor. He translated the book that refuses translation. The book reads him back.\nArc: nothing/strings -> cosmos/life -> the divine question -> vessel/return.\nDoctrine: Stay inside Daoism. Its claim: The Way is not a creator or a lord. It does not command, reward, or answer prayer. Destination: Return to the Way without a self that owns the return. Do not let it become another tradition: the Dao is the Christian God under another name; the Way personally answers prayer; Daoist emptiness is the same as Buddhist nirvana.\nQuestion under the poem: Does the journey end in the Way, in extinguishment, or in a personal home?\nUse at least three concrete images. Do not end on an abstraction.\nImages available: glass case, wound, margin before ink, red door, road, blood.\nRefrain (use verbatim as the last line): I came with empty hands; I leave with open ones.\nForbidden: ancient wisdom; cosmic dance; dance of the cosmos; eternal tapestry; tapestry of existence; in the grand scheme; whispers of the universe; the universe whispers.\nEvery line must be sayable aloud in one breath. No line longer than thirteen syllables."
+  },
+  "archive": {
+    "backend": "dict fallback",
+    "cells_filled": 1,
+    "capacity": 96,
+    "coverage": 0.01,
+    "qd_score": 88.96,
+    "best_score": 88.96,
+    "best_shelf": "h1782-w1-s15-b0062-p098",
+    "best_text": "The note splits in two and the two become rain.\nBefore the ledger, a margin of stone.\nNo case, no glass, no curator's glove.\nA thought before the thinker was a bone.\n\nThe sword has a name that is heavier than steel.\nThe hungry will call it a gift from the mud.\nHe takes with a knife, yet calls the wound his own.\nA spiritual root is a fire in the blood.\n\nThe way that can be spoken is not the stone.\nThe soft grass survives when the hard stone is broken.\nIt does not command; it makes room for the new.\nThe wheel turns on the space that was never spoken.\n\nThe jar is a door that is learning to close.\nThe road was not mine, but the walking was real.\nThe door is a mouth that is learning to close.\nI came with empty hands; I leave with open ones."
+  },
+  "evaluated": 64,
+  "improved": 6
+}

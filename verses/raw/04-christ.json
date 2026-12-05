@@ -1,0 +1,331 @@
+{
+  "poem": {
+    "shelf": "h1061-w4-s02-b0034-p042",
+    "lens": "christ",
+    "tone": "hymn",
+    "refrain": "What I was given, I was given as bread.",
+    "stanzas": [
+      {
+        "scheme": "XAXA",
+        "lines": [
+          {
+            "text": "A chord is a hand that has no bone.",
+            "stage": "strings",
+            "tradition": null,
+            "rhyme": "OW1 N",
+            "refrain": false
+          },
+          {
+            "text": "The note splits in two and the two become rain.",
+            "stage": "strings",
+            "tradition": null,
+            "rhyme": "EY1 N",
+            "refrain": false
+          },
+          {
+            "text": "Only a room with a chair and no love.",
+            "stage": "nothing",
+            "tradition": null,
+            "rhyme": "AH1 V",
+            "refrain": false
+          },
+          {
+            "text": "The pattern is a cage that remembers the chain.",
+            "stage": "strings",
+            "tradition": null,
+            "rhyme": "EY1 N",
+            "refrain": false
+          }
+        ]
+      },
+      {
+        "scheme": "XAXA",
+        "lines": [
+          {
+            "text": "The tweezers are quick, yet they open the chest.",
+            "stage": "life",
+            "tradition": null,
+            "rhyme": "EH1 S T",
+            "refrain": false
+          },
+          {
+            "text": "The bone-colored sky is a lid on the grass.",
+            "stage": "cosmos",
+            "tradition": null,
+            "rhyme": "AE1 S",
+            "refrain": false
+          },
+          {
+            "text": "He takes with a knife, yet calls the wound his own.",
+            "stage": "life",
+            "tradition": null,
+            "rhyme": "OW1 N",
+            "refrain": false
+          },
+          {
+            "text": "The palace has cases with labels of glass.",
+            "stage": "cosmos",
+            "tradition": null,
+            "rhyme": "AE1 S",
+            "refrain": false
+          }
+        ]
+      },
+      {
+        "scheme": "XAXA",
+        "lines": [
+          {
+            "text": "The tomb is a room that was never the flood.",
+            "stage": "divine",
+            "tradition": "christ",
+            "rhyme": "AH1 D",
+            "refrain": false
+          },
+          {
+            "text": "The Word was before the first page was a name.",
+            "stage": "divine",
+            "tradition": "christ",
+            "rhyme": "EY1 M",
+            "refrain": false
+          },
+          {
+            "text": "It announces the child and it does not gloat.",
+            "stage": "divine",
+            "tradition": "christ",
+            "rhyme": "OW1 T",
+            "refrain": false
+          },
+          {
+            "text": "The Lord is not a bigger flame.",
+            "stage": "divine",
+            "tradition": "christ",
+            "rhyme": "EY1 M",
+            "refrain": false
+          }
+        ]
+      },
+      {
+        "scheme": "ABAC",
+        "lines": [
+          {
+            "text": "The book in the ribs is a margin of white.",
+            "stage": "vessel",
+            "tradition": null,
+            "rhyme": "AY1 T",
+            "refrain": false
+          },
+          {
+            "text": "The road was not mine, but the walking was real.",
+            "stage": "return",
+            "tradition": null,
+            "rhyme": "IY1 L",
+            "refrain": false
+          },
+          {
+            "text": "The name on the label is faded to white.",
+            "stage": "return",
+            "tradition": null,
+            "rhyme": "AY1 T",
+            "refrain": false
+          },
+          {
+            "text": "What I was given, I was given as bread.",
+            "stage": "return",
+            "tradition": "refrain",
+            "rhyme": "EH1 D",
+            "refrain": true
+          }
+        ]
+      }
+    ],
+    "text": "A chord is a hand that has no bone.\nThe note splits in two and the two become rain.\nOnly a room with a chair and no love.\nThe pattern is a cage that remembers the chain.\n\nThe tweezers are quick, yet they open the chest.\nThe bone-colored sky is a lid on the grass.\nHe takes with a knife, yet calls the wound his own.\nThe palace has cases with labels of glass.\n\nThe tomb is a room that was never the flood.\nThe Word was before the first page was a name.\nIt announces the child and it does not gloat.\nThe Lord is not a bigger flame.\n\nThe book in the ribs is a margin of white.\nThe road was not mine, but the walking was real.\nThe name on the label is faded to white.\nWhat I was given, I was given as bread."
+  },
+  "critique": {
+    "total": 87.29,
+    "components": {
+      "emotional_resonance": 0.85,
+      "imagery": 0.921,
+      "musicality": 0.924,
+      "coherence": 0.86,
+      "economy": 0.796
+    },
+    "weights": {
+      "emotional_resonance": 0.25,
+      "imagery": 0.2,
+      "musicality": 0.2,
+      "coherence": 0.2,
+      "economy": 0.15
+    },
+    "penalties": [],
+    "line_scores": [
+      {
+        "line": 1,
+        "text": "A chord is a hand that has no bone.",
+        "score": 0.79,
+        "reasons": []
+      },
+      {
+        "line": 2,
+        "text": "The note splits in two and the two become rain.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 3,
+        "text": "Only a room with a chair and no love.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 4,
+        "text": "The pattern is a cage that remembers the chain.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 5,
+        "text": "The tweezers are quick, yet they open the chest.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 6,
+        "text": "The bone-colored sky is a lid on the grass.",
+        "score": 0.79,
+        "reasons": []
+      },
+      {
+        "line": 7,
+        "text": "He takes with a knife, yet calls the wound his own.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 8,
+        "text": "The palace has cases with labels of glass.",
+        "score": 0.79,
+        "reasons": []
+      },
+      {
+        "line": 9,
+        "text": "The tomb is a room that was never the flood.",
+        "score": 0.79,
+        "reasons": []
+      },
+      {
+        "line": 10,
+        "text": "The Word was before the first page was a name.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 11,
+        "text": "It announces the child and it does not gloat.",
+        "score": 0.63,
+        "reasons": []
+      },
+      {
+        "line": 12,
+        "text": "The Lord is not a bigger flame.",
+        "score": 0.63,
+        "reasons": []
+      },
+      {
+        "line": 13,
+        "text": "The book in the ribs is a margin of white.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 14,
+        "text": "The road was not mine, but the walking was real.",
+        "score": 0.63,
+        "reasons": []
+      },
+      {
+        "line": 15,
+        "text": "The name on the label is faded to white.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 16,
+        "text": "What I was given, I was given as bread.",
+        "score": 0.78,
+        "reasons": []
+      }
+    ],
+    "weakest_line": {
+      "line": 11,
+      "text": "It announces the child and it does not gloat.",
+      "score": 0.63,
+      "reasons": []
+    },
+    "demands": [
+      "Line 11 is the weakest: “It announces the child and it does not gloat.” — it carries no image and no turn. Replace it or cut it."
+    ],
+    "notes": [
+      "Strongest line: 1 — “A chord is a hand that has no bone.”.",
+      "Concrete images: bone, bread, cage, case, chain, chair, chest, child.",
+      "The quatrains scan and the rhymes answer.",
+      "The draft is lean; few lines repeat themselves."
+    ]
+  },
+  "brief": {
+    "shelf": {
+      "hexagon": 1061,
+      "wall": 4,
+      "shelf": 2,
+      "book": 34,
+      "page": 42,
+      "label": "h1061-w4-s02-b0034-p042"
+    },
+    "seed": 11649742843508147540,
+    "lens": "christ",
+    "tone": "hymn",
+    "voice": "owner",
+    "form": "quatrain_refrain",
+    "refrain": "What I was given, I was given as bread.",
+    "arc": [
+      [
+        "nothing",
+        "strings"
+      ],
+      [
+        "cosmos",
+        "life"
+      ],
+      [
+        "divine"
+      ],
+      [
+        "vessel",
+        "return"
+      ]
+    ],
+    "images": [
+      "ledger",
+      "note",
+      "spiritual root",
+      "sky",
+      "white door",
+      "crack"
+    ],
+    "tensions": [
+      "name"
+    ],
+    "instruction": "Write a poem from The Eighth Book: four quatrains, a refrain at the end.\nTone: hymn. A repeatable refrain, a public voice, clean stresses, room for a congregation.\nVoice: The Owner of Nothing. The realization that nothing is possessed, and therefore everything can be cared for. You do not have to own something to care for it.\nArc: nothing/strings -> cosmos/life -> the divine question -> vessel/return.\nDoctrine: Stay inside Christianity. Its claim: God is personal, speaks, and gives grace. Love, forgiveness, and return to the Lord are central. Destination: Return to the Lord: a personal home, not an extinction of the self. Do not let it become another tradition: the Lord is merely the Dao with a face; nirvana and heaven are the same silence; grace is earned by emptying the self.\nQuestion under the poem: Is the world a ledger of names or a field of empty phenomena?\nUse at least three concrete images. Do not end on an abstraction.\nImages available: ledger, note, spiritual root, sky, white door, crack.\nRefrain (use verbatim as the last line): What I was given, I was given as bread.\nForbidden: ancient wisdom; cosmic dance; dance of the cosmos; eternal tapestry; tapestry of existence; in the grand scheme; whispers of the universe; the universe whispers.\nEvery line must be sayable aloud in one breath. No line longer than thirteen syllables."
+  },
+  "archive": {
+    "backend": "dict fallback",
+    "cells_filled": 1,
+    "capacity": 96,
+    "coverage": 0.01,
+    "qd_score": 87.29,
+    "best_score": 87.29,
+    "best_shelf": "h1061-w4-s02-b0034-p042",
+    "best_text": "A chord is a hand that has no bone.\nThe note splits in two and the two become rain.\nOnly a room with a chair and no love.\nThe pattern is a cage that remembers the chain.\n\nThe tweezers are quick, yet they open the chest.\nThe bone-colored sky is a lid on the grass.\nHe takes with a knife, yet calls the wound his own.\nThe palace has cases with labels of glass.\n\nThe tomb is a room that was never the flood.\nThe Word was before the first page was a name.\nIt announces the child and it does not gloat.\nThe Lord is not a bigger flame.\n\nThe book in the ribs is a margin of white.\nThe road was not mine, but the walking was real.\nThe name on the label is faded to white.\nWhat I was given, I was given as bread."
+  },
+  "evaluated": 64,
+  "improved": 6
+}

@@ -1,0 +1,274 @@
+# The Owner of Nothing — machine-readable seed cosmology.
+# This is a poetic source, not a doctrinal or scientific authority.
+# The engine reads it, compiles briefs from it, and never merges the traditions.
+
+[meta]
+name = "The Owner of Nothing"
+version = "0.1.0"
+central_line = "Nothing belongs to me, yet everything is worthy of my care."
+chinese = "萬物皆借，萬物皆愛。"
+premise = "Being is borrowed. Care is the response to the loan."
+warning = "Physics describes; myth interprets; theology argues. Do not collapse these registers."
+
+# ---------------------------------------------------------------------------
+# Roles. The Tourist is the wandering consciousness. The Owner of Nothing is
+# the realization the Tourist arrives at, not a separate religion and not a
+# fourth tradition that resolves the other three.
+# ---------------------------------------------------------------------------
+
+# ---------------------------------------------------------------------------
+# Forbidden language, lexicon, forms, refrains. The critic penalizes clichés hard.
+# ---------------------------------------------------------------------------
+
+[lexicon]
+
+cliche = [
+  "ancient wisdom",
+  "cosmic dance",
+  "dance of the cosmos",
+  "eternal tapestry",
+  "tapestry of existence",
+  "in the grand scheme",
+  "whispers of the universe",
+  "the universe whispers",
+  "journey of the soul",
+  "everything happens for a reason",
+  "we are all one",
+  "all paths lead",
+  "many names for the same",
+  "same light",
+  "one truth",
+  "veil of reality",
+  "boundless tapestry",
+  "mystical union of all religions",
+  "the secret of the universe",
+  "energy of the cosmos",
+]
+
+abstract_words = [
+  "truth", "wisdom", "eternity", "eternal", "essence", "oneness", "infinity",
+  "transcendence", "consciousness", "beingness", "universal", "cosmic",
+  "soul", "destiny", "purpose", "meaning", "enlightenment", "awakening",
+]
+
+concrete_words = [
+  "jar", "glass", "cup", "water", "rain", "river", "sea", "ocean", "sky", "star",
+  "stone", "sand", "salt", "dust", "leaf", "tree", "mud", "lotus", "fire", "light",
+  "dark", "moon", "tide", "hand", "hands", "eye", "mouth", "heart", "bone", "blood",
+  "bread", "cross", "tomb", "road", "door", "wall", "floor", "clock", "wheel", "raft",
+  "string", "note", "chord", "throat", "field", "cell", "wound", "medicine", "father",
+  "child", "feet", "shore", "spring", "valley", "pond", "grain", "block", "crack",
+]
+
+forms = ["quatrain_refrain"]
+
+refrains = [
+  "Nothing belongs to me; everything is lent.",
+  "I carry what was lent, and give it back.",
+  "Nothing is mine to keep; all of it is cared for.",
+  "The jar is empty. The light was never mine.",
+  "I hold the loan, and open both my hands.",
+  "What I was given, I was given to give.",
+  "I called no place my own, and the world became my home.",
+  "A guest beneath the stars, I leave the light I found.",
+  "I came with empty hands; I leave with open ones.",
+  "The road was never mine, and still I walked it home.",
+]
+
+[roles.cosmos]
+name = "The Cosmos"
+claim = "The world being experienced: stars, stone, salt, weather, and distance."
+danger = "It is not a person and does not owe the Tourist a welcome."
+
+[roles.tourist]
+name = "The Tourist"
+claim = "A temporary observer travelling through existence: a guest, not a proprietor."
+paradox = "The Tourist is a stranger to the universe and a product of it. The same stardust is doing the looking."
+practice = ["visit", "notice", "learn", "love", "leave", "call no place his own"]
+images = ["road", "passport", "window", "footsteps", "guest", "stranger", "open eyes", "borrowed ground"]
+forbidden = ["the Tourist owns the world", "the Tourist is a god", "the Tourist resolves every religion"]
+
+[roles.owner]
+name = "The Owner of Nothing"
+claim = "The realization that nothing is possessed, and therefore everything can be cared for."
+paradox = "You do not have to own something to care for it."
+practice = ["carry lightly", "give", "return", "love without possessing"]
+images = ["jar", "loan", "open hand", "cracked cup", "borrowed light"]
+forbidden = ["ownership is the goal", "detachment means indifference"]
+
+[roles.witness]
+name = "The Witness"
+claim = "The universe becoming briefly able to look at itself."
+paradox = "The eye is made of what it sees."
+practice = ["see", "name", "refuse false comfort", "keep the disagreement"]
+images = ["eye", "horizon", "mirror", "salt", "light-year"]
+
+[stages.nothing]
+name = "Nothingness"
+symbol = "∅"
+order = 0
+question = "What is there when nothing has to belong to anything?"
+images = ["room without walls", "open door", "zero", "unlit dark", "empty jar before it was blown", "silence before silence"]
+affordances = ["negation that is not threat", "permission", "unclaimed dark", "a door left open"]
+
+[stages.strings]
+name = "Fundamental reality"
+symbol = "∿"
+order = 1
+question = "What if the smallest thing is a vibration rather than a bead?"
+images = ["plucked string", "chord", "field", "note", "vibration", "borrowed throat"]
+affordances = ["music before instruments", "one note splitting into many", "shape that is held by rhythm"]
+caution = "String theory is a theoretical framework, not a proven origin story."
+
+[stages.cosmos]
+name = "Cosmos"
+symbol = "✦"
+order = 2
+question = "How does the immense become ordinary enough to touch?"
+images = ["star", "rain", "stone", "ocean", "moon", "tide", "salt", "dust", "light-year"]
+affordances = ["indifference that is not cruelty", "distance", "patience", "elemental recurrence"]
+
+[stages.life]
+name = "Life and consciousness"
+symbol = "◉"
+order = 3
+question = "What happens when the universe grows an eye?"
+images = ["cell", "eye", "hand", "mouth", "salt", "horizon", "heartbeat", "wound"]
+affordances = ["witness", "hunger as address", "the world resisting a hand", "a horizon looking back"]
+
+[stages.divine]
+name = "The divine question"
+symbol = "☰"
+order = 4
+question = "Is the ground of being a person who speaks, a way that does not, or a fire that goes out?"
+images = ["river", "valley", "wheel", "lotus", "raft", "cross", "stone", "father", "spirit"]
+affordances = ["irreducible disagreement", "three distinct destinations", "address versus silence"]
+warning = "The three traditions are not one character in different clothes."
+
+[stages.vessel]
+name = "The sacred vessel"
+symbol = "🫙"
+order = 5
+question = "What can a temporary self carry without owning?"
+images = ["jar", "crack", "glass", "sand", "cup", "water", "hands", "light", "loan"]
+affordances = ["holding lightly", "the crack that lets light through", "care without possession", "borrowed light"]
+
+[stages.return]
+name = "Return"
+symbol = "↺"
+order = 6
+question = "Where does the borrowed thing go when the hands open?"
+images = ["rain", "sea", "sky", "shore", "note", "string", "fire", "road", "open hand"]
+affordances = ["recurrence", "release", "unknown destination", "no receipt"]
+
+# ---------------------------------------------------------------------------
+# Traditions. These must keep their disagreements visible.
+# ---------------------------------------------------------------------------
+
+[traditions.dao]
+name = "Daoism"
+short = "Dao"
+claim = "The Way is not a creator or a lord. It does not command, reward, or answer prayer."
+self = "The self is not a permanent owner; it is a pattern in the ten thousand things."
+destination = "Return to the Way without a self that owns the return."
+practice = ["wuwei", "settling", "not forcing", "emptying", "finding the low place"]
+images = ["river", "valley", "wheel", "uncarved block", "water", "mud", "spring"]
+disagreements = [
+  "does not posit a personal creator",
+  "does not address a lord in prayer",
+  "salvation is not a courtroom acquittal",
+]
+forbidden_merges = [
+  "the Dao is the Christian God under another name",
+  "the Way personally answers prayer",
+  "Daoist emptiness is the same as Buddhist nirvana",
+]
+
+[traditions.buddha]
+name = "Buddhism"
+short = "Buddha"
+claim = "Suffering arises with craving and clinging. Liberation is the end of that knot, not union with a creator."
+self = "There is no permanent, independent self to own or to lose."
+destination = "Nirvana: the fire goes out. Not a throne, not a return to a creator."
+practice = ["mindfulness", "letting go", "the middle way", "seeing impermanence", "compassion"]
+images = ["lotus", "raft", "fire", "thirst", "knot", "mud", "wound", "medicine"]
+disagreements = [
+  "does not teach a permanent self that returns to God",
+  "nirvana is not a place and not a personal heaven",
+  "the raft is abandoned after crossing",
+]
+forbidden_merges = [
+  "nirvana is the same as heaven",
+  "the Buddha is a mask of Christ",
+  "the self survives death unchanged",
+]
+
+[traditions.christ]
+name = "Christianity"
+short = "Christ"
+claim = "God is personal, speaks, and gives grace. Love, forgiveness, and return to the Lord are central."
+self = "The person is loved by God and called into relationship, not dissolved into an impersonal whole."
+destination = "Return to the Lord: a personal home, not an extinction of the self."
+practice = ["grace", "forgiveness", "love of neighbor", "repentance", "hope"]
+images = ["cross", "empty tomb", "father", "prodigal", "feet", "bread", "spirit", "stone"]
+disagreements = [
+  "God is not an impersonal principle",
+  "grace is not a technique one performs",
+  "the destination is personal, not the extinction of the self",
+]
+forbidden_merges = [
+  "the Lord is merely the Dao with a face",
+  "nirvana and heaven are the same silence",
+  "grace is earned by emptying the self",
+]
+
+# ---------------------------------------------------------------------------
+# The disagreement graph. Each edge is a question the poems may hold open.
+# ---------------------------------------------------------------------------
+
+[[tensions]]
+id = "creator"
+question = "Is the ground of being a person who speaks, or a way that does not?"
+dao = "The Way gives no command and has no ear for praise."
+buddha = "The question of a creator is not the question that ends suffering."
+christ = "The Lord speaks, calls, and is addressed as a person."
+
+[[tensions]]
+id = "self"
+question = "Is the self a borrowed vessel, a knot to untie, or a beloved child?"
+dao = "The self is a pattern, not a proprietor."
+buddha = "The self is a knot of wanting with no owner inside."
+christ = "The self is loved by name and called to love the neighbor."
+
+[[tensions]]
+id = "destination"
+question = "Does the journey end in the Way, in extinguishment, or in a personal home?"
+dao = "Things return to the Way without a receipt."
+buddha = "The fire goes out; there is no one left to ask where the flame went."
+christ = "The child comes home to a father who runs to meet him."
+
+[[tensions]]
+id = "practice"
+question = "Is liberation effort, surrender, or grace?"
+dao = "Do not force. Let the mud settle."
+buddha = "See clearly, let go, and practice without clinging."
+christ = "You cannot earn it. Grace arrives before the speech is finished."
+
+[[tensions]]
+id = "suffering"
+question = "Is suffering a knot of craving, a sign of separation, or a cross to carry?"
+dao = "Suffering comes from forcing the river."
+buddha = "Suffering comes from clinging to what cannot stay."
+christ = "Suffering is carried in love and is not the last word."
+
+[tone.plain]
+name = "plain"
+instruction = "Short sentences. No ornament that does not carry weight. Speak as if to one person."
+
+[tone.hymn]
+name = "hymn"
+instruction = "A repeatable refrain, a public voice, clean stresses, room for a congregation."
+
+[tone.oracle]
+name = "oracle"
+instruction = "Compressed, strange, and exact. No fog. The strangeness must be in the image, not the syntax."

@@ -1,0 +1,341 @@
+{
+  "title": "RToC Chapter Codex",
+  "note": "Each chapter declares the book-jurisdiction on the page and the lattice turns it performs. The semantic codex for all 256 subsets and 1,024 covers is book-combinatorics.json; this file records which parts of that codex the prose actually inhabits.",
+  "chapters": [
+    {
+      "number": 1,
+      "file": "01-the-book-in-the-ribs.md",
+      "title": "The Book in the Ribs",
+      "status": "drafted",
+      "active": ["tao"],
+      "mentioned": ["bible", "quran", "tripitaka", "gita", "avesta", "edda", "popol", "tao"],
+      "enters": [
+        {
+          "book": "tao",
+          "from": "empty",
+          "to": "tao",
+          "resisted_by": null,
+          "meaning": "The unindexed eighth book enters through the empty set. The first assertion is a refusal to be indexed."
+        }
+      ],
+      "exits": [],
+      "semantic_event": "Han Yul wakes in the Head Realm and performs his first subtraction. The Tao enters through the one jurisdiction the ledger does not inspect.",
+      "pair_focus": [],
+      "cost": "The sword loses its name; the margin under Han Yul's ribs begins to fill.",
+      "next": "The seven books notice that something has entered without a slot."
+    },
+    {
+      "number": 2,
+      "file": "02-the-man-upstairs.md",
+      "title": "The Man Upstairs",
+      "status": "drafted",
+      "active": ["bible", "quran", "tripitaka", "gita", "avesta", "edda", "popol", "tao"],
+      "mentioned": ["bible", "quran", "tripitaka", "gita", "avesta", "edda", "popol", "tao"],
+      "enters": [
+        {
+          "book": "bible",
+          "from": "tao",
+          "to": "bible+tao",
+          "resisted_by": "tao",
+          "meaning": "Baek Seo-ah enters. Personal address is imposed on the nameless jurisdiction."
+        },
+        {
+          "book": "tripitaka",
+          "from": "bible+tao",
+          "to": "bible+tripitaka+tao",
+          "resisted_by": "tao",
+          "meaning": "Ven. Beop-jin enters. The room must hold two emptinesses and a Word."
+        },
+        {
+          "book": "quran",
+          "from": "bible+tripitaka+tao",
+          "to": "bible+quran+tripitaka+tao",
+          "resisted_by": "tripitaka",
+          "meaning": "Yusuf Kim recites in the road. Recitation collapses the local multiplicity."
+        },
+        {
+          "book": "gita",
+          "from": "bible+quran+tripitaka+tao",
+          "to": "bible+quran+tripitaka+gita+tao",
+          "resisted_by": "tripitaka",
+          "meaning": "Priya Seo hears the prophecy and chooses action."
+        },
+        {
+          "book": "avesta",
+          "from": "bible+quran+tripitaka+gita+tao",
+          "to": "bible+quran+tripitaka+gita+avesta+tao",
+          "resisted_by": "quran",
+          "meaning": "Farah Mun lets the flame choose between a new lie and a new truth."
+        },
+        {
+          "book": "edda",
+          "from": "bible+quran+tripitaka+gita+avesta+tao",
+          "to": "bible+quran+tripitaka+gita+avesta+edda+tao",
+          "resisted_by": "avesta",
+          "meaning": "Ragnar Han hears a new name to die for and calls it good."
+        },
+        {
+          "book": "popol",
+          "from": "bible+quran+tripitaka+gita+avesta+edda+tao",
+          "to": "bible+quran+tripitaka+gita+avesta+edda+popol+tao",
+          "resisted_by": "edda",
+          "meaning": "Mina Ixchel begins a story about a man who lost his name. The total library is convened."
+        }
+      ],
+      "exits": [],
+      "semantic_event": "The prophecy becomes public. The seven carriers answer it in their own jurisdictions, and the total library is assembled for the first time.",
+      "pair_focus": [
+        "bible|quran",
+        "bible|tripitaka",
+        "bible|tao",
+        "quran|tao",
+        "gita|edda",
+        "avesta|popol",
+        "tripitaka|tao"
+      ],
+      "cost": "Han Yul cannot finish saying his own name. The book records the prophecy in the margin.",
+      "next": "The Palace sends the Taxidermists to file the miracle and the voice that refused them."
+    },
+    {
+      "number": 3,
+      "file": "03-the-still-small-voice.md",
+      "title": "The Still Small Voice",
+      "status": "drafted",
+      "active": ["bible", "tripitaka", "tao"],
+      "mentioned": ["bible", "tripitaka", "gita", "avesta", "tao"],
+      "enters": [],
+      "exits": [],
+      "semantic_event": "The Palace tries to file the unclaimed dead. Three books hold the room; a voice with no entry refuses the claimant field. No book enters or leaves.",
+      "pair_focus": [
+        "bible|tripitaka",
+        "bible|tao",
+        "tripitaka|tao"
+      ],
+      "cost": "The name prophet is taken out of Han Yul's mouth and becomes something other people say about him.",
+      "next": "The seven call a council. The eighth is ordered to manifest."
+    },
+    {
+      "number": 4,
+      "file": "04-the-assembly-of-no-self.md",
+      "title": "The Assembly of No-Self",
+      "status": "drafted",
+      "active": ["bible", "quran", "tripitaka", "gita", "avesta", "edda", "popol", "tao"],
+      "mentioned": ["bible", "quran", "tripitaka", "gita", "avesta", "edda", "popol", "tao"],
+      "enters": [],
+      "exits": [],
+      "semantic_event": "The total library is forced to manifest. The event splits into seven rooms. Han Yul refuses to name the room, the books, or himself; the book subtracts the name council instead. The rank does not change; the jurisdiction loses its title.",
+      "pair_focus": [
+        "bible|quran",
+        "bible|tripitaka",
+        "bible|tao",
+        "quran|tripitaka",
+        "quran|tao",
+        "tripitaka|tao",
+        "gita|edda",
+        "avesta|popol",
+        "edda|popol"
+      ],
+      "cost": "Han Yul loses the word peace. Beop-jin carries the label FRAUD in his bowl.",
+      "next": "A jurisdictional overlap destroys a city. The Palace deploys the Domain of Purity."
+    },
+    {
+      "number": 5,
+      "file": "05-the-city-that-was-not-named.md",
+      "title": "The City That Was Not Named",
+      "status": "drafted",
+      "active": ["bible", "quran", "tripitaka", "gita", "avesta", "edda", "popol", "tao"],
+      "mentioned": ["bible", "quran", "tripitaka", "gita", "avesta", "edda", "popol", "tao"],
+      "enters": [
+        {
+          "book": "tao",
+          "from": "bible+quran+tripitaka+gita+avesta+edda+popol",
+          "to": "bible+quran+tripitaka+gita+avesta+edda+popol+tao",
+          "resisted_by": "bible",
+          "meaning": "The eighth enters the seven-book disaster. The room cannot file the refusal that arrives with him."
+        }
+      ],
+      "exits": [],
+      "semantic_event": "A city becomes the overlap of seven jurisdictions and is purified into survival. Han Yul subtracts the name of the disaster, not the city. The Domain of Purity is left with nothing to digest.",
+      "pair_focus": [
+        "bible|quran",
+        "bible|tripitaka",
+        "bible|gita",
+        "bible|avesta",
+        "bible|edda",
+        "bible|popol",
+        "bible|tao",
+        "quran|tripitaka",
+        "quran|gita",
+        "quran|avesta",
+        "quran|edda",
+        "quran|popol",
+        "quran|tao",
+        "tripitaka|gita",
+        "tripitaka|avesta",
+        "tripitaka|edda",
+        "tripitaka|popol",
+        "tripitaka|tao",
+        "gita|avesta",
+        "gita|edda",
+        "gita|popol",
+        "gita|tao",
+        "avesta|edda",
+        "avesta|popol",
+        "avesta|tao",
+        "edda|popol",
+        "edda|tao",
+        "popol|tao"
+      ],
+      "cost": "Han Yul loses the word rescue. The city survives without knowing what was done to it.",
+      "next": "The Guide shows him the previous Eighth and why she chose erasure."
+    },
+    {
+      "number": 6,
+      "file": "06-the-previous-one.md",
+      "title": "The Previous One",
+      "status": "drafted",
+      "active": ["bible", "edda", "tao"],
+      "mentioned": ["bible", "tripitaka", "gita", "edda", "popol", "tao"],
+      "enters": [
+        {
+          "book": "tao",
+          "from": "bible+edda",
+          "to": "bible+edda+tao",
+          "resisted_by": "edda",
+          "meaning": "The Guide's Tao enters the story she has been refusing to tell. Doom and forgiveness have to make room for a text that will not be named."
+        }
+      ],
+      "exits": [],
+      "semantic_event": "The Guide reveals that she was the previous Eighth. She carried the Tao, was offered a fate, and chose to be forgotten. The story she tells is a cover that cannot be filed.",
+      "pair_focus": [
+        "bible|edda",
+        "bible|tao",
+        "edda|tao"
+      ],
+      "cost": "The Guide's name is gone. She can teach Han Yul only by making herself less than a person in the record.",
+      "next": "The Future King returns and offers Han Yul a fate."
+    },
+    {
+      "number": 7,
+      "file": "07-the-kings-offer.md",
+      "title": "The King's Offer",
+      "status": "planned",
+      "active": ["quran", "edda", "tao"],
+      "mentioned": ["bible", "quran", "tripitaka", "gita", "avesta", "edda", "popol", "tao"],
+      "enters": [
+        {
+          "book": "quran",
+          "from": "edda+tao",
+          "to": "quran+edda+tao",
+          "resisted_by": "tao",
+          "meaning": "Yusuf enters the King's offer. Submission and fate argue over who owns the future."
+        }
+      ],
+      "exits": [],
+      "semantic_event": "The Future King offers Han Yul a fixed fate: a name, a throne, and a death that would be useful. Han Yul refuses to name him. The King cannot file a refusal that does not claim anything.",
+      "pair_focus": [
+        "quran|edda",
+        "quran|tao",
+        "edda|tao"
+      ],
+      "cost": "Han Yul loses the word future. He can still act, but he cannot say what he is acting toward.",
+      "next": "The angels become public. The cultivators classify them as outer gods."
+    },
+    {
+      "number": 8,
+      "file": "08-the-polite-invasion.md",
+      "title": "The Polite Invasion",
+      "status": "planned",
+      "active": ["bible", "quran", "tripitaka", "tao"],
+      "mentioned": ["bible", "quran", "tripitaka", "gita", "avesta", "edda", "popol", "tao"],
+      "enters": [
+        {
+          "book": "quran",
+          "from": "bible+tripitaka+tao",
+          "to": "bible+quran+tripitaka+tao",
+          "resisted_by": "bible",
+          "meaning": "The public miracle forces the One and the Word into the same room. They do not become the same claim."
+        }
+      ],
+      "exits": [],
+      "semantic_event": "The angels appear at the city gate and announce. Cultivators call them outer gods because their taxonomy has no category for a messenger. The books argue over what the event means.",
+      "pair_focus": [
+        "bible|quran",
+        "bible|tripitaka",
+        "bible|tao",
+        "quran|tripitaka",
+        "quran|tao",
+        "tripitaka|tao"
+      ],
+      "cost": "Seo-ah must forgive what cannot be forgiven. Han Yul becomes more of a sign and less of a person.",
+      "next": "The Head Realm opens its second eye."
+    },
+    {
+      "number": 9,
+      "file": "09-the-second-eye.md",
+      "title": "The Second Eye",
+      "status": "planned",
+      "active": ["bible", "quran", "tripitaka", "gita", "avesta", "edda", "popol", "tao"],
+      "mentioned": ["bible", "quran", "tripitaka", "gita", "avesta", "edda", "popol", "tao"],
+      "enters": [
+        {
+          "book": "avesta",
+          "from": "bible+quran+tripitaka+gita+tao",
+          "to": "bible+quran+tripitaka+gita+avesta+tao",
+          "resisted_by": "tripitaka",
+          "meaning": "Fire enters the room where the eye is opening. It separates truth from the story the eye wants to tell."
+        },
+        {
+          "book": "edda",
+          "from": "bible+quran+tripitaka+gita+avesta+tao",
+          "to": "bible+quran+tripitaka+gita+avesta+edda+tao",
+          "resisted_by": "avesta",
+          "meaning": "Doom enters. The eye's opening becomes a fate that can be chosen or refused."
+        },
+        {
+          "book": "popol",
+          "from": "bible+quran+tripitaka+gita+avesta+edda+tao",
+          "to": "bible+quran+tripitaka+gita+avesta+edda+popol+tao",
+          "resisted_by": "edda",
+          "meaning": "Story enters last. The total library becomes a story about a total library."
+        }
+      ],
+      "exits": [],
+      "semantic_event": "The Head Realm opens its second eye. The seven books try to name the Tao; the Tao names nothing. The Future King is almost named. Han Yul refuses to name him.",
+      "pair_focus": [
+        "bible|tao",
+        "quran|tao",
+        "tripitaka|tao",
+        "gita|tao",
+        "avesta|tao",
+        "edda|tao",
+        "popol|tao",
+        "avesta|popol"
+      ],
+      "cost": "Han Yul loses the word I. The margin is almost full.",
+      "next": "The cycle cracks. The Enders are freed from their fixed fates and from their guarantees."
+    },
+    {
+      "number": 10,
+      "file": "10-the-unnamed-throne.md",
+      "title": "The Unnamed Throne",
+      "status": "planned",
+      "active": ["tao"],
+      "mentioned": ["bible", "quran", "tripitaka", "gita", "avesta", "edda", "popol", "tao"],
+      "enters": [],
+      "exits": [
+        {
+          "book": "tao",
+          "from": "tao",
+          "to": "empty",
+          "resisted_by": null,
+          "meaning": "Han Yul relinquishes the book's jurisdiction, not the book. The Tao remains a text; it stops being his throne."
+        }
+      ],
+      "semantic_event": "Han Yul leaves the Head Realm as a guest, not an owner. He sets down a jar on the threshold. The books remain. The ledger has no row for the ending.",
+      "pair_focus": [],
+      "cost": "He does not get to own even the title of Guest. The margin is left blank.",
+      "next": "The Eighth Book remains, unowned."
+    }
+  ]
+}

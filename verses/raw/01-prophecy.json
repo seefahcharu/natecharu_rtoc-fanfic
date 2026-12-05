@@ -1,0 +1,346 @@
+{
+  "poem": {
+    "shelf": "h0950-w2-s28-b0055-p055",
+    "lens": "tension",
+    "tone": "prophetic",
+    "refrain": "Eden, Earth, Firmament: I am a scroll.",
+    "stanzas": [
+      {
+        "scheme": "XAXA",
+        "lines": [
+          {
+            "text": "The blank label waits for a name.",
+            "stage": "nothing",
+            "tradition": null,
+            "rhyme": "EY1 M",
+            "refrain": false
+          },
+          {
+            "text": "The note splits in two and the two become rain.",
+            "stage": "strings",
+            "tradition": null,
+            "rhyme": "EY1 N",
+            "refrain": false
+          },
+          {
+            "text": "The case has no lock; the glass is open.",
+            "stage": "nothing",
+            "tradition": null,
+            "rhyme": "OW1 P AH0 N",
+            "refrain": false
+          },
+          {
+            "text": "The pattern is a cage that remembers the chain.",
+            "stage": "strings",
+            "tradition": null,
+            "rhyme": "EY1 N",
+            "refrain": false
+          }
+        ]
+      },
+      {
+        "scheme": "XAXA",
+        "lines": [
+          {
+            "text": "The sword has a name that is heavier than steel.",
+            "stage": "life",
+            "tradition": null,
+            "rhyme": "IY1 L",
+            "refrain": false
+          },
+          {
+            "text": "The platform is warm, yet it is the tongue of a mouth.",
+            "stage": "cosmos",
+            "tradition": null,
+            "rhyme": "AW1 TH",
+            "refrain": false
+          },
+          {
+            "text": "The tweezers are quick, yet they open the chest.",
+            "stage": "life",
+            "tradition": null,
+            "rhyme": "EH1 S T",
+            "refrain": false
+          },
+          {
+            "text": "The road goes north and the road goes south.",
+            "stage": "cosmos",
+            "tradition": null,
+            "rhyme": "AW1 TH",
+            "refrain": false
+          }
+        ]
+      },
+      {
+        "scheme": "XAXA",
+        "lines": [
+          {
+            "text": "The wheel turns on the space that was never spoken.",
+            "stage": "divine",
+            "tradition": "dao",
+            "rhyme": "OW1 K AH0 N",
+            "refrain": false
+          },
+          {
+            "text": "The raft is still floating; the shore is the rain.",
+            "stage": "divine",
+            "tradition": "buddha",
+            "rhyme": "EY1 N",
+            "refrain": false
+          },
+          {
+            "text": "Nothing is mine, not the bread or the sky.",
+            "stage": "divine",
+            "tradition": "christ",
+            "rhyme": "AY1",
+            "refrain": false
+          },
+          {
+            "text": "The wound is not yours, and the medicine is plain.",
+            "stage": "divine",
+            "tradition": "buddha",
+            "rhyme": "EY1 N",
+            "refrain": false
+          }
+        ]
+      },
+      {
+        "scheme": "ABAC",
+        "lines": [
+          {
+            "text": "The guest in the glass is a river that glows.",
+            "stage": "vessel",
+            "tradition": null,
+            "rhyme": "OW1 Z",
+            "refrain": false
+          },
+          {
+            "text": "The guest leaves a jar, and the guest has not wept.",
+            "stage": "return",
+            "tradition": null,
+            "rhyme": "EH1 P T",
+            "refrain": false
+          },
+          {
+            "text": "The rain comes back as a river that glows.",
+            "stage": "return",
+            "tradition": null,
+            "rhyme": "OW1 Z",
+            "refrain": false
+          },
+          {
+            "text": "Eden, Earth, Firmament: I am a scroll.",
+            "stage": "return",
+            "tradition": "refrain",
+            "rhyme": "OW1 L",
+            "refrain": true
+          }
+        ]
+      }
+    ],
+    "text": "The blank label waits for a name.\nThe note splits in two and the two become rain.\nThe case has no lock; the glass is open.\nThe pattern is a cage that remembers the chain.\n\nThe sword has a name that is heavier than steel.\nThe platform is warm, yet it is the tongue of a mouth.\nThe tweezers are quick, yet they open the chest.\nThe road goes north and the road goes south.\n\nThe wheel turns on the space that was never spoken.\nThe raft is still floating; the shore is the rain.\nNothing is mine, not the bread or the sky.\nThe wound is not yours, and the medicine is plain.\n\nThe guest in the glass is a river that glows.\nThe guest leaves a jar, and the guest has not wept.\nThe rain comes back as a river that glows.\nEden, Earth, Firmament: I am a scroll."
+  },
+  "critique": {
+    "total": 89.59,
+    "components": {
+      "emotional_resonance": 0.95,
+      "imagery": 0.894,
+      "musicality": 0.934,
+      "coherence": 0.91,
+      "economy": 0.739
+    },
+    "weights": {
+      "emotional_resonance": 0.25,
+      "imagery": 0.2,
+      "musicality": 0.2,
+      "coherence": 0.2,
+      "economy": 0.15
+    },
+    "penalties": [],
+    "line_scores": [
+      {
+        "line": 1,
+        "text": "The blank label waits for a name.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 2,
+        "text": "The note splits in two and the two become rain.",
+        "score": 0.65,
+        "reasons": [
+          "repeats rain"
+        ]
+      },
+      {
+        "line": 3,
+        "text": "The case has no lock; the glass is open.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 4,
+        "text": "The pattern is a cage that remembers the chain.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 5,
+        "text": "The sword has a name that is heavier than steel.",
+        "score": 0.79,
+        "reasons": []
+      },
+      {
+        "line": 6,
+        "text": "The platform is warm, yet it is the tongue of a mouth.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 7,
+        "text": "The tweezers are quick, yet they open the chest.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 8,
+        "text": "The road goes north and the road goes south.",
+        "score": 0.63,
+        "reasons": []
+      },
+      {
+        "line": 9,
+        "text": "The wheel turns on the space that was never spoken.",
+        "score": 0.63,
+        "reasons": []
+      },
+      {
+        "line": 10,
+        "text": "The raft is still floating; the shore is the rain.",
+        "score": 0.73,
+        "reasons": [
+          "repeats rain"
+        ]
+      },
+      {
+        "line": 11,
+        "text": "Nothing is mine, not the bread or the sky.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 12,
+        "text": "The wound is not yours, and the medicine is plain.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 13,
+        "text": "The guest in the glass is a river that glows.",
+        "score": 0.73,
+        "reasons": [
+          "repeats guest"
+        ]
+      },
+      {
+        "line": 14,
+        "text": "The guest leaves a jar, and the guest has not wept.",
+        "score": 0.65,
+        "reasons": [
+          "repeats guest"
+        ]
+      },
+      {
+        "line": 15,
+        "text": "The rain comes back as a river that glows.",
+        "score": 0.65,
+        "reasons": [
+          "repeats rain"
+        ]
+      },
+      {
+        "line": 16,
+        "text": "Eden, Earth, Firmament: I am a scroll.",
+        "score": 0.78,
+        "reasons": []
+      }
+    ],
+    "weakest_line": {
+      "line": 8,
+      "text": "The road goes north and the road goes south.",
+      "score": 0.63,
+      "reasons": []
+    },
+    "demands": [
+      "Line 8 is the weakest: “The road goes north and the road goes south.” — it carries no image and no turn. Replace it or cut it."
+    ],
+    "notes": [
+      "Strongest line: 5 — “The sword has a name that is heavier than steel.”.",
+      "Concrete images: bread, cage, case, chain, chest, glass, guest, jar.",
+      "The disagreement survives: buddha, christ, dao.",
+      "The quatrains scan and the rhymes answer.",
+      "The draft is lean; few lines repeat themselves."
+    ]
+  },
+  "brief": {
+    "shelf": {
+      "hexagon": 950,
+      "wall": 2,
+      "shelf": 28,
+      "book": 55,
+      "page": 55,
+      "label": "h0950-w2-s28-b0055-p055"
+    },
+    "seed": 16784094294192374251,
+    "lens": "tension",
+    "tone": "prophetic",
+    "voice": "prophet",
+    "form": "quatrain_refrain",
+    "refrain": "Eden, Earth, Firmament: I am a scroll.",
+    "arc": [
+      [
+        "nothing",
+        "strings"
+      ],
+      [
+        "cosmos",
+        "life"
+      ],
+      [
+        "divine"
+      ],
+      [
+        "vessel",
+        "return"
+      ]
+    ],
+    "images": [
+      "door",
+      "wing",
+      "silence before the ledger",
+      "firmament",
+      "valley",
+      "sky"
+    ],
+    "tensions": [
+      "name",
+      "power",
+      "suffering",
+      "destination",
+      "prophecy"
+    ],
+    "instruction": "Write a poem from The Eighth Book: four quatrains, a refrain at the end.\nTone: prophetic. Declarative, public, and costly. Announce, do not argue. Every claim must name a concrete thing it puts at risk.\nVoice: The Prophet. A voice that claims Eden, Earth, and the Firmament for the God who made them. The more he speaks for the Lord, the less of his own name remains.\nArc: nothing/strings -> cosmos/life -> the divine question -> vessel/return.\nDoctrine: Hold at least two traditions in view. Do not reconcile them into one wisdom. The Dao has no lord; the Buddha's nirvana is not a throne; the Christian God is a person who speaks. Keep the disagreement visible.\nQuestion under the poem: Is the world a ledger of names or a field of empty phenomena? Is power taking, emptying, or given? Is suffering a knot of craving, a sign of separation, or a cross to carry? Does the journey end in the Way, in extinguishment, or in a personal home? Who has the right to speak for the ground of being?\nUse at least three concrete images. Do not end on an abstraction.\nImages available: door, wing, silence before the ledger, firmament, valley, sky.\nRefrain (use verbatim as the last line): Eden, Earth, Firmament: I am a scroll.\nForbidden: ancient wisdom; cosmic dance; dance of the cosmos; eternal tapestry; tapestry of existence; in the grand scheme; whispers of the universe; the universe whispers.\nEvery line must be sayable aloud in one breath. No line longer than thirteen syllables."
+  },
+  "archive": {
+    "backend": "dict fallback",
+    "cells_filled": 1,
+    "capacity": 96,
+    "coverage": 0.01,
+    "qd_score": 89.59,
+    "best_score": 89.59,
+    "best_shelf": "h0950-w2-s28-b0055-p055",
+    "best_text": "The blank label waits for a name.\nThe note splits in two and the two become rain.\nThe case has no lock; the glass is open.\nThe pattern is a cage that remembers the chain.\n\nThe sword has a name that is heavier than steel.\nThe platform is warm, yet it is the tongue of a mouth.\nThe tweezers are quick, yet they open the chest.\nThe road goes north and the road goes south.\n\nThe wheel turns on the space that was never spoken.\nThe raft is still floating; the shore is the rain.\nNothing is mine, not the bread or the sky.\nThe wound is not yours, and the medicine is plain.\n\nThe guest in the glass is a river that glows.\nThe guest leaves a jar, and the guest has not wept.\nThe rain comes back as a river that glows.\nEden, Earth, Firmament: I am a scroll."
+  },
+  "evaluated": 64,
+  "improved": 5
+}

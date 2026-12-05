@@ -1,0 +1,340 @@
+{
+  "poem": {
+    "shelf": "h2191-w3-s20-b0043-p085",
+    "lens": "tension",
+    "tone": "oracle",
+    "refrain": "The jar is empty. The light was never mine.",
+    "stanzas": [
+      {
+        "scheme": "XAXA",
+        "lines": [
+          {
+            "text": "The note splits in two and the two become rain.",
+            "stage": "strings",
+            "tradition": null,
+            "rhyme": "EY1 N",
+            "refrain": false
+          },
+          {
+            "text": "The chord is a line that the world must align.",
+            "stage": "strings",
+            "tradition": null,
+            "rhyme": "AY1 N",
+            "refrain": false
+          },
+          {
+            "text": "No hand has turned the page, yet it has no age.",
+            "stage": "nothing",
+            "tradition": null,
+            "rhyme": "EY1 JH",
+            "refrain": false
+          },
+          {
+            "text": "One note is plucked and the dark has a spine.",
+            "stage": "strings",
+            "tradition": null,
+            "rhyme": "AY1 N",
+            "refrain": false
+          }
+        ]
+      },
+      {
+        "scheme": "XAXA",
+        "lines": [
+          {
+            "text": "The man with the sword has forgotten the steel.",
+            "stage": "life",
+            "tradition": null,
+            "rhyme": "IY1 L",
+            "refrain": false
+          },
+          {
+            "text": "The eye in the lid is a stone in a glass.",
+            "stage": "cosmos",
+            "tradition": null,
+            "rhyme": "AE1 S",
+            "refrain": false
+          },
+          {
+            "text": "The tweezers are quick, yet they open the chest.",
+            "stage": "life",
+            "tradition": null,
+            "rhyme": "EH1 S T",
+            "refrain": false
+          },
+          {
+            "text": "The bone-colored sky is a lid on the grass.",
+            "stage": "cosmos",
+            "tradition": null,
+            "rhyme": "AE1 S",
+            "refrain": false
+          }
+        ]
+      },
+      {
+        "scheme": "XAXA",
+        "lines": [
+          {
+            "text": "The name that can be named is a bone.",
+            "stage": "divine",
+            "tradition": "dao",
+            "rhyme": "OW1 N",
+            "refrain": false
+          },
+          {
+            "text": "The wound is not yours, and the medicine is plain.",
+            "stage": "divine",
+            "tradition": "buddha",
+            "rhyme": "EY1 N",
+            "refrain": false
+          },
+          {
+            "text": "The Lord is not a bigger flame.",
+            "stage": "divine",
+            "tradition": "christ",
+            "rhyme": "EY1 M",
+            "refrain": false
+          },
+          {
+            "text": "The raft is still floating; the shore is the rain.",
+            "stage": "divine",
+            "tradition": "buddha",
+            "rhyme": "EY1 N",
+            "refrain": false
+          }
+        ]
+      },
+      {
+        "scheme": "ABAC",
+        "lines": [
+          {
+            "text": "The jar is a door that is learning to close.",
+            "stage": "vessel",
+            "tradition": null,
+            "rhyme": "OW1 S",
+            "refrain": false
+          },
+          {
+            "text": "The loan is not mine, yet the jar is gold.",
+            "stage": "vessel",
+            "tradition": null,
+            "rhyme": "OW1 L D",
+            "refrain": false
+          },
+          {
+            "text": "The door is a mouth that is learning to close.",
+            "stage": "return",
+            "tradition": null,
+            "rhyme": "OW1 S",
+            "refrain": false
+          },
+          {
+            "text": "The jar is empty. The light was never mine.",
+            "stage": "return",
+            "tradition": "refrain",
+            "rhyme": "AY1 N",
+            "refrain": true
+          }
+        ]
+      }
+    ],
+    "text": "The note splits in two and the two become rain.\nThe chord is a line that the world must align.\nNo hand has turned the page, yet it has no age.\nOne note is plucked and the dark has a spine.\n\nThe man with the sword has forgotten the steel.\nThe eye in the lid is a stone in a glass.\nThe tweezers are quick, yet they open the chest.\nThe bone-colored sky is a lid on the grass.\n\nThe name that can be named is a bone.\nThe wound is not yours, and the medicine is plain.\nThe Lord is not a bigger flame.\nThe raft is still floating; the shore is the rain.\n\nThe jar is a door that is learning to close.\nThe loan is not mine, yet the jar is gold.\nThe door is a mouth that is learning to close.\nThe jar is empty. The light was never mine."
+  },
+  "critique": {
+    "total": 89.11,
+    "components": {
+      "emotional_resonance": 0.95,
+      "imagery": 0.897,
+      "musicality": 0.918,
+      "coherence": 0.91,
+      "economy": 0.724
+    },
+    "weights": {
+      "emotional_resonance": 0.25,
+      "imagery": 0.2,
+      "musicality": 0.2,
+      "coherence": 0.2,
+      "economy": 0.15
+    },
+    "penalties": [],
+    "line_scores": [
+      {
+        "line": 1,
+        "text": "The note splits in two and the two become rain.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 2,
+        "text": "The chord is a line that the world must align.",
+        "score": 0.63,
+        "reasons": []
+      },
+      {
+        "line": 3,
+        "text": "No hand has turned the page, yet it has no age.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 4,
+        "text": "One note is plucked and the dark has a spine.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 5,
+        "text": "The man with the sword has forgotten the steel.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 6,
+        "text": "The eye in the lid is a stone in a glass.",
+        "score": 0.79,
+        "reasons": []
+      },
+      {
+        "line": 7,
+        "text": "The tweezers are quick, yet they open the chest.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 8,
+        "text": "The bone-colored sky is a lid on the grass.",
+        "score": 0.79,
+        "reasons": []
+      },
+      {
+        "line": 9,
+        "text": "The name that can be named is a bone.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 10,
+        "text": "The wound is not yours, and the medicine is plain.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 11,
+        "text": "The Lord is not a bigger flame.",
+        "score": 0.63,
+        "reasons": []
+      },
+      {
+        "line": 12,
+        "text": "The raft is still floating; the shore is the rain.",
+        "score": 0.79,
+        "reasons": []
+      },
+      {
+        "line": 13,
+        "text": "The jar is a door that is learning to close.",
+        "score": 0.65,
+        "reasons": [
+          "repeats jar"
+        ]
+      },
+      {
+        "line": 14,
+        "text": "The loan is not mine, yet the jar is gold.",
+        "score": 0.65,
+        "reasons": [
+          "repeats jar"
+        ]
+      },
+      {
+        "line": 15,
+        "text": "The door is a mouth that is learning to close.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 16,
+        "text": "The jar is empty. The light was never mine.",
+        "score": 0.86,
+        "reasons": []
+      }
+    ],
+    "weakest_line": {
+      "line": 2,
+      "text": "The chord is a line that the world must align.",
+      "score": 0.63,
+      "reasons": []
+    },
+    "demands": [
+      "Line 2 is the weakest: “The chord is a line that the world must align.” — it carries no image and no turn. Replace it or cut it."
+    ],
+    "notes": [
+      "Strongest line: 16 — “The jar is empty. The light was never mine.”.",
+      "Concrete images: bone, chest, chord, dark, door, eye, flame, glass.",
+      "The disagreement survives: buddha, christ, dao.",
+      "The quatrains scan and the rhymes answer.",
+      "The draft is lean; few lines repeat themselves."
+    ]
+  },
+  "brief": {
+    "shelf": {
+      "hexagon": 2191,
+      "wall": 3,
+      "shelf": 20,
+      "book": 43,
+      "page": 85,
+      "label": "h2191-w3-s20-b0043-p085"
+    },
+    "seed": 13374766821015790936,
+    "lens": "tension",
+    "tone": "oracle",
+    "voice": "king",
+    "form": "quatrain_refrain",
+    "refrain": "The jar is empty. The light was never mine.",
+    "arc": [
+      [
+        "nothing",
+        "strings"
+      ],
+      [
+        "cosmos",
+        "life"
+      ],
+      [
+        "divine"
+      ],
+      [
+        "vessel",
+        "return"
+      ]
+    ],
+    "images": [
+      "chord",
+      "firmament",
+      "ledger",
+      "spiritual root",
+      "sky",
+      "rain"
+    ],
+    "tensions": [
+      "name",
+      "power",
+      "suffering",
+      "destination",
+      "prophecy"
+    ],
+    "instruction": "Write a poem from The Eighth Book: four quatrains, a refrain at the end.\nTone: oracle. Compressed, strange, and exact. No fog. The strangeness must be in the image, not the syntax.\nVoice: The Future King. The keeper of the cycle, the taxidermist of Enders, the Fate Supreme Deity who labels every case. He owns every future except the one that has no name.\nArc: nothing/strings -> cosmos/life -> the divine question -> vessel/return.\nDoctrine: Hold at least two traditions in view. Do not reconcile them into one wisdom. The Dao has no lord; the Buddha's nirvana is not a throne; the Christian God is a person who speaks. Keep the disagreement visible.\nQuestion under the poem: Is the world a ledger of names or a field of empty phenomena? Is power taking, emptying, or given? Is suffering a knot of craving, a sign of separation, or a cross to carry? Does the journey end in the Way, in extinguishment, or in a personal home? Who has the right to speak for the ground of being?\nUse at least three concrete images. Do not end on an abstraction.\nImages available: chord, firmament, ledger, spiritual root, sky, rain.\nRefrain (use verbatim as the last line): The jar is empty. The light was never mine.\nForbidden: ancient wisdom; cosmic dance; dance of the cosmos; eternal tapestry; tapestry of existence; in the grand scheme; whispers of the universe; the universe whispers.\nEvery line must be sayable aloud in one breath. No line longer than thirteen syllables."
+  },
+  "archive": {
+    "backend": "dict fallback",
+    "cells_filled": 1,
+    "capacity": 96,
+    "coverage": 0.01,
+    "qd_score": 89.11,
+    "best_score": 89.11,
+    "best_shelf": "h2191-w3-s20-b0043-p085",
+    "best_text": "The note splits in two and the two become rain.\nThe chord is a line that the world must align.\nNo hand has turned the page, yet it has no age.\nOne note is plucked and the dark has a spine.\n\nThe man with the sword has forgotten the steel.\nThe eye in the lid is a stone in a glass.\nThe tweezers are quick, yet they open the chest.\nThe bone-colored sky is a lid on the grass.\n\nThe name that can be named is a bone.\nThe wound is not yours, and the medicine is plain.\nThe Lord is not a bigger flame.\nThe raft is still floating; the shore is the rain.\n\nThe jar is a door that is learning to close.\nThe loan is not mine, yet the jar is gold.\nThe door is a mouth that is learning to close.\nThe jar is empty. The light was never mine."
+  },
+  "evaluated": 64,
+  "improved": 6
+}

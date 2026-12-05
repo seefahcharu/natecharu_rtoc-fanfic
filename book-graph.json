@@ -1,0 +1,321 @@
+{
+  "title": "RToC Book Graph",
+  "principle": "Every book is a node. Every pair of books shares an edge. The edge is the argument, not a synthesis.",
+  "counting": {
+    "nodes": 8,
+    "undirected_edges": 28,
+    "directed_arcs": 56,
+    "ordered_readings": 40320,
+    "unordered_readings": 20160,
+    "hamiltonian_cycles": 5040
+  },
+  "density": {
+    "nodes": 8,
+    "possible_edges": 28,
+    "present_edges": 28,
+    "density": 1.0,
+    "degree_per_node": 7
+  },
+  "extensions": {
+    "subset_lattice": {
+      "documentation": "book-combinatorics.md",
+      "data": "book-combinatorics.json",
+      "generator": "build_book_combinatorics.py",
+      "all_subsets": 256,
+      "nonempty_subsets": 255,
+      "cover_relations": 1024,
+      "internal_argument_instances": 1792,
+      "ordered_selections_including_empty": 109601,
+      "full_orderings": 40320,
+      "semantic_layer": "Every subset is a named jurisdiction; every cover is a two-way event with resistance and cost."
+    }
+  },
+  "nodes": [
+    {
+      "id": "bible",
+      "book": "The Bible",
+      "carrier": "Baek Seo-ah",
+      "faction": "The Open Door",
+      "domain": "personal address, grace, resurrection, the Word",
+      "claim": "God speaks; the Word becomes flesh.",
+      "limit": "cannot be wielded; it answers love",
+      "cost": "forgive the unforgivable, or the book closes",
+      "anchor": "John 1:1"
+    },
+    {
+      "id": "quran",
+      "book": "The Quran",
+      "carrier": "Yusuf Kim",
+      "faction": "The House of One",
+      "domain": "recitation, tawhid, mercy, judgment",
+      "claim": "God is One; recitation collapses multiplicity.",
+      "limit": "must be recited, not used",
+      "cost": "submit, not command",
+      "anchor": "Surah 112"
+    },
+    {
+      "id": "tripitaka",
+      "book": "The Tripitaka",
+      "carrier": "Ven. Beop-jin",
+      "faction": "The Silent Order",
+      "domain": "no-self, dependent origination, compassion",
+      "claim": "Form is emptiness; the self is optional.",
+      "limit": "cannot save someone who clings",
+      "cost": "lose the ability to want",
+      "anchor": "Heart Sutra; Dhammapada 5"
+    },
+    {
+      "id": "gita",
+      "book": "The Bhagavad Gita",
+      "carrier": "Priya Seo",
+      "faction": "The Field",
+      "domain": "duty, devotion, the field of action",
+      "claim": "Act without attachment to the fruits of action.",
+      "limit": "only works where there is a duty",
+      "cost": "act even when action is wrong",
+      "anchor": "Bhagavad Gita 2:47"
+    },
+    {
+      "id": "avesta",
+      "book": "The Avesta",
+      "carrier": "Farah Mun",
+      "faction": "The Pure",
+      "domain": "truth, fire, the cosmic choice",
+      "claim": "Truth is best; fire separates truth from lie.",
+      "limit": "cannot forgive; it can only purify",
+      "cost": "choose absolutely",
+      "anchor": "Ashem Vohu"
+    },
+    {
+      "id": "edda",
+      "book": "The Poetic Edda",
+      "carrier": "Ragnar Han",
+      "faction": "The Fated",
+      "domain": "fate, runes, sacrifice, doom",
+      "claim": "The doom is real; glory is what survives.",
+      "limit": "cannot avert Ragnarok",
+      "cost": "every rune costs a real sacrifice",
+      "anchor": "Havamal 77"
+    },
+    {
+      "id": "popol",
+      "book": "The Popol Vuh",
+      "carrier": "Mina Ixchel",
+      "faction": "The Storytellers",
+      "domain": "creation, twins, the underworld, maize",
+      "claim": "The world is a story that can be retold.",
+      "limit": "needs a story; silence breaks it",
+      "cost": "become a character in someone else's story",
+      "anchor": "Popol Vuh opening"
+    },
+    {
+      "id": "tao",
+      "book": "The Tao Te Ching",
+      "carrier": "Han Yul",
+      "faction": "The Guests",
+      "domain": "namelessness, non-action, yielding, subtraction",
+      "claim": "The name that can be named is not the constant name.",
+      "limit": "cannot subtract what he loves",
+      "cost": "every subtraction removes a word from his identity",
+      "anchor": "Tao Te Ching 1"
+    }
+  ],
+  "edges": [
+    {
+      "source": "tao",
+      "target": "bible",
+      "relation": "names / refuses to name",
+      "fault_line": "Is the ultimate a Person or a way?",
+      "scene": "Han Yul tries to translate I AM; the book removes the pronoun."
+    },
+    {
+      "source": "tao",
+      "target": "quran",
+      "relation": "silence / recitation",
+      "fault_line": "The One commands; the Way yields.",
+      "scene": "Yusuf recites; the Tao book goes quiet but does not submit."
+    },
+    {
+      "source": "tao",
+      "target": "tripitaka",
+      "relation": "two emptinesses",
+      "fault_line": "Buddhist emptiness ends suffering; Tao emptiness makes room.",
+      "scene": "Beop-jin asks whether the self is included; the Tao book says nothing."
+    },
+    {
+      "source": "tao",
+      "target": "gita",
+      "relation": "non-action / action",
+      "fault_line": "Duty versus non-contention.",
+      "scene": "Priya draws her sword; Han Yul refuses to name it; it is still a sword."
+    },
+    {
+      "source": "tao",
+      "target": "avesta",
+      "relation": "both/neither / truth-lie",
+      "fault_line": "Inclusion versus purification.",
+      "scene": "Farah's flame bends toward Han Yul and cannot decide if he is true or false."
+    },
+    {
+      "source": "tao",
+      "target": "edda",
+      "relation": "no fixed fate / doom",
+      "fault_line": "Useless survival versus heroic death.",
+      "scene": "Ragnar offers a rune; Han Yul subtracts the name of the doom; Ragnar laughs."
+    },
+    {
+      "source": "tao",
+      "target": "popol",
+      "relation": "nameless origin / named origin",
+      "fault_line": "Refusal versus retelling.",
+      "scene": "Mina tells a story about Han Yul; the Tao book edits the margin and the story changes."
+    },
+    {
+      "source": "bible",
+      "target": "quran",
+      "relation": "Word / recitation",
+      "fault_line": "Incarnation versus tawhid; grace versus submission.",
+      "scene": "Seo-ah and Yusuf argue whether the voice at the grave is a person or a message."
+    },
+    {
+      "source": "bible",
+      "target": "tripitaka",
+      "relation": "person / no-self",
+      "fault_line": "Love versus detachment.",
+      "scene": "Seo-ah says, 'You are not a sign; you are a person.' Beop-jin says, 'Let him be empty.'"
+    },
+    {
+      "source": "bible",
+      "target": "gita",
+      "relation": "grace / duty",
+      "fault_line": "Gift versus action.",
+      "scene": "Priya asks whether grace excuses inaction; Seo-ah asks whether duty can love an enemy."
+    },
+    {
+      "source": "bible",
+      "target": "avesta",
+      "relation": "forgiveness / purification",
+      "fault_line": "Mercy versus purity.",
+      "scene": "Farah wants to burn the fraud label; Seo-ah wants to forgive the Curator; the label does not burn."
+    },
+    {
+      "source": "bible",
+      "target": "edda",
+      "relation": "resurrection / doom",
+      "fault_line": "Hope versus fatalism.",
+      "scene": "Ragnar asks what Seo-ah's God does about Ragnarok; she says, 'He ends it'; he says, 'That's what I'm afraid of.'"
+    },
+    {
+      "source": "bible",
+      "target": "popol",
+      "relation": "Word / story",
+      "fault_line": "Revelation versus retelling.",
+      "scene": "Mina offers to tell the dead girl back to life; Seo-ah says she is not a story; Mina says everyone is."
+    },
+    {
+      "source": "quran",
+      "target": "tripitaka",
+      "relation": "submission / no-self",
+      "fault_line": "Surrender to a Person versus release from self.",
+      "scene": "Yusuf says, 'There is no god but God'; Beop-jin says, 'There is no self to submit'; both are silence."
+    },
+    {
+      "source": "quran",
+      "target": "gita",
+      "relation": "one God / many forms",
+      "fault_line": "Iconoclasm versus avatar.",
+      "scene": "Yusuf recites; the Gita's chariot appears; the chariot has no idol, but it is still an image."
+    },
+    {
+      "source": "quran",
+      "target": "avesta",
+      "relation": "mercy / judgment",
+      "fault_line": "Mercy versus dualism.",
+      "scene": "Farah asks if fire can burn a lie without burning the liar; Yusuf says only God judges."
+    },
+    {
+      "source": "quran",
+      "target": "edda",
+      "relation": "judgment / doom",
+      "fault_line": "Accountability versus fatalism.",
+      "scene": "Ragnar's runes predict a doom; Yusuf says a doom is not a judgment; Ragnar says it is worse."
+    },
+    {
+      "source": "quran",
+      "target": "popol",
+      "relation": "revelation / retelling",
+      "fault_line": "Fixed text versus living story.",
+      "scene": "Mina retells the Quran's story of the girl; Yusuf stops her at the first changed word."
+    },
+    {
+      "source": "tripitaka",
+      "target": "gita",
+      "relation": "non-action / duty",
+      "fault_line": "Detachment versus engagement.",
+      "scene": "Priya asks Beop-jin to fight; he says, 'There is no one to fight'; she says, 'That's convenient.'"
+    },
+    {
+      "source": "tripitaka",
+      "target": "avesta",
+      "relation": "compassion / purification",
+      "fault_line": "Acceptance versus division.",
+      "scene": "Farah's fire finds no lie in Beop-jin; he says there is no one there; she says that is a lie."
+    },
+    {
+      "source": "tripitaka",
+      "target": "edda",
+      "relation": "no-self / heroic name",
+      "fault_line": "Erasure versus legacy.",
+      "scene": "Ragnar carves Beop-jin's name; Beop-jin says it is not his; the rune still glows."
+    },
+    {
+      "source": "tripitaka",
+      "target": "popol",
+      "relation": "emptiness / story",
+      "fault_line": "Release from story versus rebirth in story.",
+      "scene": "Mina tells a story where Beop-jin is the hero; he forgets the story and the story forgets him."
+    },
+    {
+      "source": "gita",
+      "target": "avesta",
+      "relation": "action / purification",
+      "fault_line": "Ends versus means.",
+      "scene": "Priya fights a lie; Farah burns it; the battlefield becomes a fire temple."
+    },
+    {
+      "source": "gita",
+      "target": "edda",
+      "relation": "duty / doom",
+      "fault_line": "Duty versus fate.",
+      "scene": "Priya and Ragnar argue whether a doomed warrior should still fight; both say yes for different reasons."
+    },
+    {
+      "source": "gita",
+      "target": "popol",
+      "relation": "field / story",
+      "fault_line": "Agency versus script.",
+      "scene": "Priya refuses a role; Mina says the refusal is the role."
+    },
+    {
+      "source": "avesta",
+      "target": "edda",
+      "relation": "truth / doom",
+      "fault_line": "Purification versus inevitability.",
+      "scene": "Farah asks if the doom can be burned; Ragnar says no, but it can be made meaningful; she says that is a lie."
+    },
+    {
+      "source": "avesta",
+      "target": "popol",
+      "relation": "truth / story",
+      "fault_line": "Absolute truth versus narrative truth.",
+      "scene": "Farah's fire tests Mina's story; the story changes each time and the flame cannot decide."
+    },
+    {
+      "source": "edda",
+      "target": "popol",
+      "relation": "doom / retelling",
+      "fault_line": "Fate versus revision.",
+      "scene": "Ragnar carves the doom; Mina tells it again with a different ending; the rune cracks."
+    }
+  ]
+}

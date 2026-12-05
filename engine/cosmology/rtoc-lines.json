@@ -1,0 +1,488 @@
+[
+  {
+    "text": "Before the ledger, a margin of stone.",
+    "stage": "nothing",
+    "rhyme": "OW1 N"
+  },
+  {
+    "text": "A thought before the thinker was a bone.",
+    "stage": "nothing",
+    "rhyme": "OW1 N"
+  },
+  {
+    "text": "The blank label waits for a name.",
+    "stage": "nothing",
+    "rhyme": "EY1 M"
+  },
+  {
+    "text": "The dark before the ledger is the same.",
+    "stage": "nothing",
+    "rhyme": "EY1 M"
+  },
+  {
+    "text": "The dark is not a punishment, only a page.",
+    "stage": "nothing",
+    "rhyme": "EY1 JH"
+  },
+  {
+    "text": "No hand has turned the page, yet it has no age.",
+    "stage": "nothing",
+    "rhyme": "EY1 JH"
+  },
+  {
+    "text": "A door without a wall stands open.",
+    "stage": "nothing",
+    "rhyme": "OW1 P AH0 N"
+  },
+  {
+    "text": "The case has no lock; the glass is open.",
+    "stage": "nothing",
+    "rhyme": "OW1 P AH0 N"
+  },
+  {
+    "text": "The empty jar was never mine to keep.",
+    "stage": "nothing",
+    "rhyme": "IY1 P"
+  },
+  {
+    "text": "The well beneath it is dark and deep.",
+    "stage": "nothing",
+    "rhyme": "IY1 P"
+  },
+  {
+    "text": "Nothing was written in the ledger, and nothing was owed.",
+    "stage": "nothing",
+    "rhyme": "OW1 D"
+  },
+  {
+    "text": "The first silence was a road, yet it was a load.",
+    "stage": "nothing",
+    "rhyme": "OW1 D"
+  },
+  {
+    "text": "No case, no glass, no curator's glove.",
+    "stage": "nothing",
+    "rhyme": "AH1 V"
+  },
+  {
+    "text": "Only a room with a chair and no love.",
+    "stage": "nothing",
+    "rhyme": "AH1 V"
+  },
+  {
+    "text": "The first silence was a room with no floor.",
+    "stage": "nothing",
+    "rhyme": "AO1 R"
+  },
+  {
+    "text": "The ledger was a house with no door.",
+    "stage": "nothing",
+    "rhyme": "AO1 R"
+  },
+  {
+    "text": "One note is plucked and the dark has a spine.",
+    "stage": "strings",
+    "rhyme": "AY1 N"
+  },
+  {
+    "text": "The chord is a line that the world must align.",
+    "stage": "strings",
+    "rhyme": "AY1 N"
+  },
+  {
+    "text": "A string is a promise the silence must keep.",
+    "stage": "strings",
+    "rhyme": "IY1 P"
+  },
+  {
+    "text": "It vibrates awake while the stone is asleep.",
+    "stage": "strings",
+    "rhyme": "IY1 P"
+  },
+  {
+    "text": "The first word was a tremor in the bone.",
+    "stage": "strings",
+    "rhyme": "OW1 N"
+  },
+  {
+    "text": "It made a small room and left it alone.",
+    "stage": "strings",
+    "rhyme": "OW1 N"
+  },
+  {
+    "text": "The note splits in two and the two become rain.",
+    "stage": "strings",
+    "rhyme": "EY1 N"
+  },
+  {
+    "text": "The pattern is a cage that remembers the chain.",
+    "stage": "strings",
+    "rhyme": "EY1 N"
+  },
+  {
+    "text": "A chord is a hand that has no bone.",
+    "stage": "strings",
+    "rhyme": "OW1 N"
+  },
+  {
+    "text": "It holds up the sky and calls it a stone.",
+    "stage": "strings",
+    "rhyme": "OW1 N"
+  },
+  {
+    "text": "The skull is a sky with a pale sun pinned.",
+    "stage": "cosmos",
+    "rhyme": "IH1 N D"
+  },
+  {
+    "text": "The fields go gray and the road is thinned.",
+    "stage": "cosmos",
+    "rhyme": "IH1 N D"
+  },
+  {
+    "text": "A ledger waits on a table of stone.",
+    "stage": "cosmos",
+    "rhyme": "OW1 N"
+  },
+  {
+    "text": "The names are seeds that were never sown.",
+    "stage": "cosmos",
+    "rhyme": "OW1 N"
+  },
+  {
+    "text": "The palace has cases with labels of glass.",
+    "stage": "cosmos",
+    "rhyme": "AE1 S"
+  },
+  {
+    "text": "The curator's gloves are learning to pass.",
+    "stage": "cosmos",
+    "rhyme": "AE1 S"
+  },
+  {
+    "text": "The bone-colored sky is a lid on the grass.",
+    "stage": "cosmos",
+    "rhyme": "AE1 S"
+  },
+  {
+    "text": "The eye in the lid is a stone in a glass.",
+    "stage": "cosmos",
+    "rhyme": "AE1 S"
+  },
+  {
+    "text": "The platform is warm, yet it is the tongue of a mouth.",
+    "stage": "cosmos",
+    "rhyme": "AW1 TH"
+  },
+  {
+    "text": "The road goes north and the road goes south.",
+    "stage": "cosmos",
+    "rhyme": "AW1 TH"
+  },
+  {
+    "text": "A boy in a ditch has a root in his chest.",
+    "stage": "life",
+    "rhyme": "EH1 S T"
+  },
+  {
+    "text": "The tweezers are quick, yet they open the chest.",
+    "stage": "life",
+    "rhyme": "EH1 S T"
+  },
+  {
+    "text": "The sword has a name that is heavier than steel.",
+    "stage": "life",
+    "rhyme": "IY1 L"
+  },
+  {
+    "text": "The man with the sword has forgotten the steel.",
+    "stage": "life",
+    "rhyme": "IY1 L"
+  },
+  {
+    "text": "The bandit counts teeth on a necklace of bone.",
+    "stage": "life",
+    "rhyme": "OW1 N"
+  },
+  {
+    "text": "He takes with a knife, yet calls the wound his own.",
+    "stage": "life",
+    "rhyme": "OW1 N"
+  },
+  {
+    "text": "The red gate is wet; the knives are awake.",
+    "stage": "life",
+    "rhyme": "EY1 K"
+  },
+  {
+    "text": "The world is a ledger, yet the sword can take.",
+    "stage": "life",
+    "rhyme": "EY1 K"
+  },
+  {
+    "text": "A spiritual root is a fire in the blood.",
+    "stage": "life",
+    "rhyme": "AH1 D"
+  },
+  {
+    "text": "The hungry will call it a gift from the mud.",
+    "stage": "life",
+    "rhyme": "AH1 D"
+  },
+  {
+    "text": "The way that can be spoken is not the stone.",
+    "stage": "divine",
+    "rhyme": "OW1 N",
+    "tradition": "dao"
+  },
+  {
+    "text": "The name that can be named is a bone.",
+    "stage": "divine",
+    "rhyme": "OW1 N",
+    "tradition": "dao"
+  },
+  {
+    "text": "The valley is low and the river runs through.",
+    "stage": "divine",
+    "rhyme": "UW1",
+    "tradition": "dao"
+  },
+  {
+    "text": "It does not command; it makes room for the new.",
+    "stage": "divine",
+    "rhyme": "UW1",
+    "tradition": "dao"
+  },
+  {
+    "text": "The soft grass survives when the hard stone is broken.",
+    "stage": "divine",
+    "rhyme": "OW1 K AH0 N",
+    "tradition": "dao"
+  },
+  {
+    "text": "The wheel turns on the space that was never spoken.",
+    "stage": "divine",
+    "rhyme": "OW1 K AH0 N",
+    "tradition": "dao"
+  },
+  {
+    "text": "Form is a bowl, yet a stone is inside.",
+    "stage": "divine",
+    "rhyme": "AY1 D",
+    "tradition": "buddha"
+  },
+  {
+    "text": "The raft is abandoned; the river is wide.",
+    "stage": "divine",
+    "rhyme": "AY1 D",
+    "tradition": "buddha"
+  },
+  {
+    "text": "The self is a knot in the rope of desire.",
+    "stage": "divine",
+    "rhyme": "AY1 ER0",
+    "tradition": "buddha"
+  },
+  {
+    "text": "The fire goes out and the knot is not fire.",
+    "stage": "divine",
+    "rhyme": "AY1 ER0",
+    "tradition": "buddha"
+  },
+  {
+    "text": "The wound is not yours, and the medicine is plain.",
+    "stage": "divine",
+    "rhyme": "EY1 N",
+    "tradition": "buddha"
+  },
+  {
+    "text": "The raft is still floating; the shore is the rain.",
+    "stage": "divine",
+    "rhyme": "EY1 N",
+    "tradition": "buddha"
+  },
+  {
+    "text": "The Word was before the first page was a name.",
+    "stage": "divine",
+    "rhyme": "EY1 M",
+    "tradition": "christ"
+  },
+  {
+    "text": "The Lord is not a bigger flame.",
+    "stage": "divine",
+    "rhyme": "EY1 M",
+    "tradition": "christ"
+  },
+  {
+    "text": "The angel comes in a grandmother's coat.",
+    "stage": "divine",
+    "rhyme": "OW1 T",
+    "tradition": "christ"
+  },
+  {
+    "text": "It announces the child and it does not gloat.",
+    "stage": "divine",
+    "rhyme": "OW1 T",
+    "tradition": "christ"
+  },
+  {
+    "text": "The cross is a door that was opened by blood.",
+    "stage": "divine",
+    "rhyme": "AH1 D",
+    "tradition": "christ"
+  },
+  {
+    "text": "The tomb is a room that was never the flood.",
+    "stage": "divine",
+    "rhyme": "AH1 D",
+    "tradition": "christ"
+  },
+  {
+    "text": "I shall be the prophet of Eden and Earth.",
+    "stage": "divine",
+    "rhyme": "ER1 TH",
+    "tradition": "christ",
+    "voice": "prophet"
+  },
+  {
+    "text": "The Firmament waits for the word of its worth.",
+    "stage": "divine",
+    "rhyme": "ER1 TH",
+    "tradition": "christ",
+    "voice": "prophet"
+  },
+  {
+    "text": "Peace to all phenomena, under the sky.",
+    "stage": "divine",
+    "rhyme": "AY1",
+    "tradition": "christ",
+    "voice": "prophet"
+  },
+  {
+    "text": "Nothing is mine, not the bread or the sky.",
+    "stage": "divine",
+    "rhyme": "AY1",
+    "tradition": "christ",
+    "voice": "prophet"
+  },
+  {
+    "text": "The book in the ribs is a margin of white.",
+    "stage": "vessel",
+    "rhyme": "AY1 T"
+  },
+  {
+    "text": "It turns in the dark and it reads by its light.",
+    "stage": "vessel",
+    "rhyme": "AY1 T"
+  },
+  {
+    "text": "The jar is a cup that was made to be broken.",
+    "stage": "vessel",
+    "rhyme": "OW1 K AH0 N"
+  },
+  {
+    "text": "The crack lets the light in; the light is a token.",
+    "stage": "vessel",
+    "rhyme": "OW1 K AH0 N"
+  },
+  {
+    "text": "My hands are not mine, but they know how to hold.",
+    "stage": "vessel",
+    "rhyme": "OW1 L D"
+  },
+  {
+    "text": "The loan is not mine, yet the jar is gold.",
+    "stage": "vessel",
+    "rhyme": "OW1 L D"
+  },
+  {
+    "text": "The page in my mouth is a name I forgot.",
+    "stage": "vessel",
+    "rhyme": "AA1 T"
+  },
+  {
+    "text": "The book keeps a margin for what I am not.",
+    "stage": "vessel",
+    "rhyme": "AA1 T"
+  },
+  {
+    "text": "The vessel is empty and therefore can hold.",
+    "stage": "vessel",
+    "rhyme": "OW1 L D"
+  },
+  {
+    "text": "The guest is not late, and the guest has gold.",
+    "stage": "vessel",
+    "rhyme": "OW1 L D"
+  },
+  {
+    "text": "The jar is a door that is learning to close.",
+    "stage": "vessel",
+    "rhyme": "OW1 S"
+  },
+  {
+    "text": "The guest in the glass is a river that glows.",
+    "stage": "vessel",
+    "rhyme": "OW1 Z"
+  },
+  {
+    "text": "The door is a mouth that is learning to close.",
+    "stage": "return",
+    "rhyme": "OW1 S"
+  },
+  {
+    "text": "The rain comes back as a river that glows.",
+    "stage": "return",
+    "rhyme": "OW1 Z"
+  },
+  {
+    "text": "The name comes off and the thing remains.",
+    "stage": "return",
+    "rhyme": "EY1 N Z"
+  },
+  {
+    "text": "The world is a field and the field is in chains.",
+    "stage": "return",
+    "rhyme": "EY1 N Z"
+  },
+  {
+    "text": "I leave the light where I found it before.",
+    "stage": "return",
+    "rhyme": "AO1 R"
+  },
+  {
+    "text": "I do not look back at the door or the floor.",
+    "stage": "return",
+    "rhyme": "AO1 R"
+  },
+  {
+    "text": "The open hand gives what the closed hand has kept.",
+    "stage": "return",
+    "rhyme": "EH1 P T"
+  },
+  {
+    "text": "The guest leaves a jar, and the guest has not wept.",
+    "stage": "return",
+    "rhyme": "EH1 P T"
+  },
+  {
+    "text": "The road was not mine, but the walking was real.",
+    "stage": "return",
+    "rhyme": "IY1 L"
+  },
+  {
+    "text": "The wound is a door, and the door has to heal.",
+    "stage": "return",
+    "rhyme": "IY1 L"
+  },
+  {
+    "text": "The shelf is a rib and the rib is a light.",
+    "stage": "return",
+    "rhyme": "AY1 T"
+  },
+  {
+    "text": "The name on the label is faded to white.",
+    "stage": "return",
+    "rhyme": "AY1 T"
+  }
+]

@@ -1,0 +1,331 @@
+{
+  "poem": {
+    "shelf": "h0608-w1-s18-b0029-p049",
+    "lens": "buddha",
+    "tone": "oracle",
+    "refrain": "Peace to all phenomena; the door is not mine.",
+    "stanzas": [
+      {
+        "scheme": "XAXA",
+        "lines": [
+          {
+            "text": "The first silence was a road, yet it was a load.",
+            "stage": "nothing",
+            "tradition": null,
+            "rhyme": "OW1 D",
+            "refrain": false
+          },
+          {
+            "text": "The note splits in two and the two become rain.",
+            "stage": "strings",
+            "tradition": null,
+            "rhyme": "EY1 N",
+            "refrain": false
+          },
+          {
+            "text": "The dark is not a punishment, only a page.",
+            "stage": "nothing",
+            "tradition": null,
+            "rhyme": "EY1 JH",
+            "refrain": false
+          },
+          {
+            "text": "The pattern is a cage that remembers the chain.",
+            "stage": "strings",
+            "tradition": null,
+            "rhyme": "EY1 N",
+            "refrain": false
+          }
+        ]
+      },
+      {
+        "scheme": "XAXA",
+        "lines": [
+          {
+            "text": "The tweezers are quick, yet they open the chest.",
+            "stage": "life",
+            "tradition": null,
+            "rhyme": "EH1 S T",
+            "refrain": false
+          },
+          {
+            "text": "The world is a ledger, yet the sword can take.",
+            "stage": "life",
+            "tradition": null,
+            "rhyme": "EY1 K",
+            "refrain": false
+          },
+          {
+            "text": "He takes with a knife, yet calls the wound his own.",
+            "stage": "life",
+            "tradition": null,
+            "rhyme": "OW1 N",
+            "refrain": false
+          },
+          {
+            "text": "The red gate is wet; the knives are awake.",
+            "stage": "life",
+            "tradition": null,
+            "rhyme": "EY1 K",
+            "refrain": false
+          }
+        ]
+      },
+      {
+        "scheme": "XAXA",
+        "lines": [
+          {
+            "text": "The raft is still floating; the shore is the rain.",
+            "stage": "divine",
+            "tradition": "buddha",
+            "rhyme": "EY1 N",
+            "refrain": false
+          },
+          {
+            "text": "The raft is abandoned; the river is wide.",
+            "stage": "divine",
+            "tradition": "buddha",
+            "rhyme": "AY1 D",
+            "refrain": false
+          },
+          {
+            "text": "The wound is not yours, and the medicine is plain.",
+            "stage": "divine",
+            "tradition": "buddha",
+            "rhyme": "EY1 N",
+            "refrain": false
+          },
+          {
+            "text": "Form is a bowl, yet a stone is inside.",
+            "stage": "divine",
+            "tradition": "buddha",
+            "rhyme": "AY1 D",
+            "refrain": false
+          }
+        ]
+      },
+      {
+        "scheme": "ABAC",
+        "lines": [
+          {
+            "text": "The book in the ribs is a margin of white.",
+            "stage": "vessel",
+            "tradition": null,
+            "rhyme": "AY1 T",
+            "refrain": false
+          },
+          {
+            "text": "The guest leaves a jar, and the guest has not wept.",
+            "stage": "return",
+            "tradition": null,
+            "rhyme": "EH1 P T",
+            "refrain": false
+          },
+          {
+            "text": "The shelf is a rib and the rib is a light.",
+            "stage": "return",
+            "tradition": null,
+            "rhyme": "AY1 T",
+            "refrain": false
+          },
+          {
+            "text": "Peace to all phenomena; the door is not mine.",
+            "stage": "return",
+            "tradition": "refrain",
+            "rhyme": "AY1 N",
+            "refrain": true
+          }
+        ]
+      }
+    ],
+    "text": "The first silence was a road, yet it was a load.\nThe note splits in two and the two become rain.\nThe dark is not a punishment, only a page.\nThe pattern is a cage that remembers the chain.\n\nThe tweezers are quick, yet they open the chest.\nThe world is a ledger, yet the sword can take.\nHe takes with a knife, yet calls the wound his own.\nThe red gate is wet; the knives are awake.\n\nThe raft is still floating; the shore is the rain.\nThe raft is abandoned; the river is wide.\nThe wound is not yours, and the medicine is plain.\nForm is a bowl, yet a stone is inside.\n\nThe book in the ribs is a margin of white.\nThe guest leaves a jar, and the guest has not wept.\nThe shelf is a rib and the rib is a light.\nPeace to all phenomena; the door is not mine."
+  },
+  "critique": {
+    "total": 90.2,
+    "components": {
+      "emotional_resonance": 0.95,
+      "imagery": 0.923,
+      "musicality": 0.966,
+      "coherence": 0.86,
+      "economy": 0.765
+    },
+    "weights": {
+      "emotional_resonance": 0.25,
+      "imagery": 0.2,
+      "musicality": 0.2,
+      "coherence": 0.2,
+      "economy": 0.15
+    },
+    "penalties": [],
+    "line_scores": [
+      {
+        "line": 1,
+        "text": "The first silence was a road, yet it was a load.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 2,
+        "text": "The note splits in two and the two become rain.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 3,
+        "text": "The dark is not a punishment, only a page.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 4,
+        "text": "The pattern is a cage that remembers the chain.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 5,
+        "text": "The tweezers are quick, yet they open the chest.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 6,
+        "text": "The world is a ledger, yet the sword can take.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 7,
+        "text": "He takes with a knife, yet calls the wound his own.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 8,
+        "text": "The red gate is wet; the knives are awake.",
+        "score": 0.63,
+        "reasons": []
+      },
+      {
+        "line": 9,
+        "text": "The raft is still floating; the shore is the rain.",
+        "score": 0.79,
+        "reasons": []
+      },
+      {
+        "line": 10,
+        "text": "The raft is abandoned; the river is wide.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 11,
+        "text": "The wound is not yours, and the medicine is plain.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 12,
+        "text": "Form is a bowl, yet a stone is inside.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 13,
+        "text": "The book in the ribs is a margin of white.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 14,
+        "text": "The guest leaves a jar, and the guest has not wept.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 15,
+        "text": "The shelf is a rib and the rib is a light.",
+        "score": 0.79,
+        "reasons": []
+      },
+      {
+        "line": 16,
+        "text": "Peace to all phenomena; the door is not mine.",
+        "score": 0.78,
+        "reasons": []
+      }
+    ],
+    "weakest_line": {
+      "line": 8,
+      "text": "The red gate is wet; the knives are awake.",
+      "score": 0.63,
+      "reasons": []
+    },
+    "demands": [
+      "Line 8 is the weakest: “The red gate is wet; the knives are awake.” — it carries no image and no turn. Replace it or cut it."
+    ],
+    "notes": [
+      "Strongest line: 9 — “The raft is still floating; the shore is the rain.”.",
+      "Concrete images: bowl, cage, chain, chest, dark, door, gate, guest.",
+      "The quatrains scan and the rhymes answer.",
+      "The draft is lean; few lines repeat themselves."
+    ]
+  },
+  "brief": {
+    "shelf": {
+      "hexagon": 608,
+      "wall": 1,
+      "shelf": 18,
+      "book": 29,
+      "page": 49,
+      "label": "h0608-w1-s18-b0029-p049"
+    },
+    "seed": 866875568700708087,
+    "lens": "buddha",
+    "tone": "oracle",
+    "voice": "witness",
+    "form": "quatrain_refrain",
+    "refrain": "Peace to all phenomena; the door is not mine.",
+    "arc": [
+      [
+        "nothing",
+        "strings"
+      ],
+      [
+        "cosmos",
+        "life"
+      ],
+      [
+        "divine"
+      ],
+      [
+        "vessel",
+        "return"
+      ]
+    ],
+    "images": [
+      "vibration",
+      "sword",
+      "borrowed throat",
+      "white door",
+      "wheel",
+      "rib"
+    ],
+    "tensions": [
+      "destination"
+    ],
+    "instruction": "Write a poem from The Eighth Book: four quatrains, a refrain at the end.\nTone: oracle. Compressed, strange, and exact. No fog. The strangeness must be in the image, not the syntax.\nVoice: The Witness. The Head Realm becoming briefly able to look at itself. The eye is made of what it sees, and the seen thing is never the same.\nArc: nothing/strings -> cosmos/life -> the divine question -> vessel/return.\nDoctrine: Stay inside Buddhism. Its claim: Suffering arises with craving and clinging. Liberation is the end of that knot, not union with a creator. Destination: Nirvana: the fire goes out. Not a throne, not a return to a creator. Do not let it become another tradition: nirvana is the same as heaven; the Buddha is a mask of Christ; the self survives death unchanged.\nQuestion under the poem: Does the journey end in the Way, in extinguishment, or in a personal home?\nUse at least three concrete images. Do not end on an abstraction.\nImages available: vibration, sword, borrowed throat, white door, wheel, rib.\nRefrain (use verbatim as the last line): Peace to all phenomena; the door is not mine.\nForbidden: ancient wisdom; cosmic dance; dance of the cosmos; eternal tapestry; tapestry of existence; in the grand scheme; whispers of the universe; the universe whispers.\nEvery line must be sayable aloud in one breath. No line longer than thirteen syllables."
+  },
+  "archive": {
+    "backend": "dict fallback",
+    "cells_filled": 1,
+    "capacity": 96,
+    "coverage": 0.01,
+    "qd_score": 90.2,
+    "best_score": 90.2,
+    "best_shelf": "h0608-w1-s18-b0029-p049",
+    "best_text": "The first silence was a road, yet it was a load.\nThe note splits in two and the two become rain.\nThe dark is not a punishment, only a page.\nThe pattern is a cage that remembers the chain.\n\nThe tweezers are quick, yet they open the chest.\nThe world is a ledger, yet the sword can take.\nHe takes with a knife, yet calls the wound his own.\nThe red gate is wet; the knives are awake.\n\nThe raft is still floating; the shore is the rain.\nThe raft is abandoned; the river is wide.\nThe wound is not yours, and the medicine is plain.\nForm is a bowl, yet a stone is inside.\n\nThe book in the ribs is a margin of white.\nThe guest leaves a jar, and the guest has not wept.\nThe shelf is a rib and the rib is a light.\nPeace to all phenomena; the door is not mine."
+  },
+  "evaluated": 64,
+  "improved": 4
+}

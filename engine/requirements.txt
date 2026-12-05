@@ -1,0 +1,13 @@
+# Core (stdlib + small pure-Python libraries)
+jinja2==3.1.6
+cmudict==1.1.3
+pronouncing==0.3.0
+typer==0.29.3
+rich==15.0.0
+
+# Tests
+pytest==9.2.0
+
+# Optional quality-diversity backend. If it installs, the archive uses
+# ribs.archives.GridArchive; otherwise the same grid falls back to a dict.
+# ribs==0.12.2

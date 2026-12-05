@@ -1,0 +1,393 @@
+{
+  "title": "RToC Architecture Coverage",
+  "principle": "The semantic codex holds all 256 subsets and 1,024 covers. The prose must inhabit enough of it to make every book, pair, jurisdiction, and turn reachable.",
+  "structural": {
+    "books": 8,
+    "pairs": 28,
+    "subsets": 256,
+    "nonempty_subsets": 255,
+    "covers": 1024,
+    "by_rank": {
+      "0": 1,
+      "1": 8,
+      "2": 28,
+      "3": 56,
+      "4": 70,
+      "5": 56,
+      "6": 28,
+      "7": 8,
+      "8": 1
+    }
+  },
+  "codex": {
+    "subsets_with_semantics": 256,
+    "subsets_total": 256,
+    "covers_with_semantics": 1024,
+    "covers_total": 1024
+  },
+  "prose": {
+    "drafted_chapters": 6,
+    "planned_chapters": 4,
+    "active_books": [
+      "bible",
+      "quran",
+      "tripitaka",
+      "gita",
+      "avesta",
+      "edda",
+      "popol",
+      "tao"
+    ],
+    "active_book_labels": [
+      "The Bible",
+      "The Quran",
+      "The Tripitaka",
+      "The Bhagavad Gita",
+      "The Avesta",
+      "The Poetic Edda",
+      "The Popol Vuh",
+      "The Tao Te Ching"
+    ],
+    "planned_active_books": [
+      "bible",
+      "quran",
+      "tripitaka",
+      "gita",
+      "avesta",
+      "edda",
+      "popol",
+      "tao"
+    ],
+    "active_pairs": [
+      "avesta|edda",
+      "avesta|popol",
+      "avesta|tao",
+      "bible|avesta",
+      "bible|edda",
+      "bible|gita",
+      "bible|popol",
+      "bible|quran",
+      "bible|tao",
+      "bible|tripitaka",
+      "edda|popol",
+      "edda|tao",
+      "gita|avesta",
+      "gita|edda",
+      "gita|popol",
+      "gita|tao",
+      "popol|tao",
+      "quran|avesta",
+      "quran|edda",
+      "quran|gita",
+      "quran|popol",
+      "quran|tao",
+      "quran|tripitaka",
+      "tripitaka|avesta",
+      "tripitaka|edda",
+      "tripitaka|gita",
+      "tripitaka|popol",
+      "tripitaka|tao"
+    ],
+    "active_pair_count": 28,
+    "focused_pairs": [
+      "avesta|edda",
+      "avesta|popol",
+      "avesta|tao",
+      "bible|avesta",
+      "bible|edda",
+      "bible|gita",
+      "bible|popol",
+      "bible|quran",
+      "bible|tao",
+      "bible|tripitaka",
+      "edda|popol",
+      "edda|tao",
+      "gita|avesta",
+      "gita|edda",
+      "gita|popol",
+      "gita|tao",
+      "popol|tao",
+      "quran|avesta",
+      "quran|edda",
+      "quran|gita",
+      "quran|popol",
+      "quran|tao",
+      "quran|tripitaka",
+      "tripitaka|avesta",
+      "tripitaka|edda",
+      "tripitaka|gita",
+      "tripitaka|popol",
+      "tripitaka|tao"
+    ],
+    "focused_pair_count": 28,
+    "unique_subsets_on_page": [
+      "bible+edda+tao",
+      "bible+quran+tripitaka+gita+avesta+edda+popol+tao",
+      "bible+tripitaka+gita+avesta+tao",
+      "bible+tripitaka+gita+edda+popol+tao",
+      "bible+tripitaka+tao",
+      "tao"
+    ],
+    "unique_subset_count": 6,
+    "planned_subsets": [
+      "bible+quran+tripitaka+gita+avesta+edda+popol+tao",
+      "bible+quran+tripitaka+tao",
+      "quran+edda+tao",
+      "tao"
+    ],
+    "covers_on_page": [
+      "bible+edda -> bible+edda+tao",
+      "bible+quran+tripitaka+gita+avesta+edda+popol -> bible+quran+tripitaka+gita+avesta+edda+popol+tao",
+      "bible+quran+tripitaka+gita+avesta+edda+popol+tao -> bible+quran+tripitaka+gita+avesta+edda+tao",
+      "bible+quran+tripitaka+gita+avesta+edda+tao -> bible+quran+tripitaka+gita+avesta+tao",
+      "bible+quran+tripitaka+gita+avesta+tao -> bible+quran+tripitaka+gita+tao",
+      "bible+quran+tripitaka+gita+tao -> bible+quran+tripitaka+tao",
+      "bible+quran+tripitaka+tao -> bible+tripitaka+tao",
+      "bible+tao -> bible+tripitaka+tao",
+      "bible+tao -> tao",
+      "empty -> tao"
+    ],
+    "cover_on_page_count": 10,
+    "planned_covers": [
+      "bible+quran+tripitaka+gita+avesta+edda+popol+tao -> bible+quran+tripitaka+gita+avesta+edda+tao",
+      "bible+quran+tripitaka+gita+avesta+edda+tao -> bible+quran+tripitaka+gita+avesta+tao",
+      "bible+quran+tripitaka+gita+avesta+tao -> bible+quran+tripitaka+gita+tao",
+      "bible+quran+tripitaka+tao -> bible+tripitaka+tao",
+      "edda+tao -> quran+edda+tao",
+      "empty -> tao"
+    ],
+    "planned_cover_count": 6
+  },
+  "warnings": [],
+  "chapters": [
+    {
+      "number": 1,
+      "file": "01-the-book-in-the-ribs.md",
+      "title": "The Book in the Ribs",
+      "status": "drafted",
+      "active_subset_id": "tao",
+      "mentioned_subset_id": "bible+quran+tripitaka+gita+avesta+edda+popol+tao",
+      "active_rank": 1,
+      "active_arguments": 0,
+      "covers": [
+        "empty -> tao"
+      ],
+      "pair_focus": [],
+      "cost": "The sword loses its name; the margin under Han Yul's ribs begins to fill."
+    },
+    {
+      "number": 2,
+      "file": "02-the-man-upstairs.md",
+      "title": "The Man Upstairs",
+      "status": "drafted",
+      "active_subset_id": "bible+quran+tripitaka+gita+avesta+edda+popol+tao",
+      "mentioned_subset_id": "bible+quran+tripitaka+gita+avesta+edda+popol+tao",
+      "active_rank": 8,
+      "active_arguments": 28,
+      "covers": [
+        "tao -> bible+tao",
+        "bible+tao -> bible+tripitaka+tao",
+        "bible+tripitaka+tao -> bible+quran+tripitaka+tao",
+        "bible+quran+tripitaka+tao -> bible+quran+tripitaka+gita+tao",
+        "bible+quran+tripitaka+gita+tao -> bible+quran+tripitaka+gita+avesta+tao",
+        "bible+quran+tripitaka+gita+avesta+tao -> bible+quran+tripitaka+gita+avesta+edda+tao",
+        "bible+quran+tripitaka+gita+avesta+edda+tao -> bible+quran+tripitaka+gita+avesta+edda+popol+tao"
+      ],
+      "pair_focus": [
+        "bible|quran",
+        "bible|tripitaka",
+        "bible|tao",
+        "quran|tao",
+        "gita|edda",
+        "avesta|popol",
+        "tripitaka|tao"
+      ],
+      "cost": "Han Yul cannot finish saying his own name. The book records the prophecy in the margin."
+    },
+    {
+      "number": 3,
+      "file": "03-the-still-small-voice.md",
+      "title": "The Still Small Voice",
+      "status": "drafted",
+      "active_subset_id": "bible+tripitaka+tao",
+      "mentioned_subset_id": "bible+tripitaka+gita+avesta+tao",
+      "active_rank": 3,
+      "active_arguments": 3,
+      "covers": [],
+      "pair_focus": [
+        "bible|tripitaka",
+        "bible|tao",
+        "tripitaka|tao"
+      ],
+      "cost": "The name prophet is taken out of Han Yul's mouth and becomes something other people say about him."
+    },
+    {
+      "number": 4,
+      "file": "04-the-assembly-of-no-self.md",
+      "title": "The Assembly of No-Self",
+      "status": "drafted",
+      "active_subset_id": "bible+quran+tripitaka+gita+avesta+edda+popol+tao",
+      "mentioned_subset_id": "bible+quran+tripitaka+gita+avesta+edda+popol+tao",
+      "active_rank": 8,
+      "active_arguments": 28,
+      "covers": [],
+      "pair_focus": [
+        "bible|quran",
+        "bible|tripitaka",
+        "bible|tao",
+        "quran|tripitaka",
+        "quran|tao",
+        "tripitaka|tao",
+        "gita|edda",
+        "avesta|popol",
+        "edda|popol"
+      ],
+      "cost": "Han Yul loses the word peace. Beop-jin carries the label FRAUD in his bowl."
+    },
+    {
+      "number": 5,
+      "file": "05-the-city-that-was-not-named.md",
+      "title": "The City That Was Not Named",
+      "status": "drafted",
+      "active_subset_id": "bible+quran+tripitaka+gita+avesta+edda+popol+tao",
+      "mentioned_subset_id": "bible+quran+tripitaka+gita+avesta+edda+popol+tao",
+      "active_rank": 8,
+      "active_arguments": 28,
+      "covers": [
+        "bible+quran+tripitaka+gita+avesta+edda+popol -> bible+quran+tripitaka+gita+avesta+edda+popol+tao"
+      ],
+      "pair_focus": [
+        "bible|quran",
+        "bible|tripitaka",
+        "bible|gita",
+        "bible|avesta",
+        "bible|edda",
+        "bible|popol",
+        "bible|tao",
+        "quran|tripitaka",
+        "quran|gita",
+        "quran|avesta",
+        "quran|edda",
+        "quran|popol",
+        "quran|tao",
+        "tripitaka|gita",
+        "tripitaka|avesta",
+        "tripitaka|edda",
+        "tripitaka|popol",
+        "tripitaka|tao",
+        "gita|avesta",
+        "gita|edda",
+        "gita|popol",
+        "gita|tao",
+        "avesta|edda",
+        "avesta|popol",
+        "avesta|tao",
+        "edda|popol",
+        "edda|tao",
+        "popol|tao"
+      ],
+      "cost": "Han Yul loses the word rescue. The city survives without knowing what was done to it."
+    },
+    {
+      "number": 6,
+      "file": "06-the-previous-one.md",
+      "title": "The Previous One",
+      "status": "drafted",
+      "active_subset_id": "bible+edda+tao",
+      "mentioned_subset_id": "bible+tripitaka+gita+edda+popol+tao",
+      "active_rank": 3,
+      "active_arguments": 3,
+      "covers": [
+        "bible+edda -> bible+edda+tao"
+      ],
+      "pair_focus": [
+        "bible|edda",
+        "bible|tao",
+        "edda|tao"
+      ],
+      "cost": "The Guide's name is gone. She can teach Han Yul only by making herself less than a person in the record."
+    },
+    {
+      "number": 7,
+      "file": "07-the-kings-offer.md",
+      "title": "The King's Offer",
+      "status": "planned",
+      "active_subset_id": "quran+edda+tao",
+      "mentioned_subset_id": "bible+quran+tripitaka+gita+avesta+edda+popol+tao",
+      "active_rank": 3,
+      "active_arguments": 3,
+      "covers": [
+        "edda+tao -> quran+edda+tao"
+      ],
+      "pair_focus": [
+        "quran|edda",
+        "quran|tao",
+        "edda|tao"
+      ],
+      "cost": "Han Yul loses the word future. He can still act, but he cannot say what he is acting toward."
+    },
+    {
+      "number": 8,
+      "file": "08-the-polite-invasion.md",
+      "title": "The Polite Invasion",
+      "status": "planned",
+      "active_subset_id": "bible+quran+tripitaka+tao",
+      "mentioned_subset_id": "bible+quran+tripitaka+gita+avesta+edda+popol+tao",
+      "active_rank": 4,
+      "active_arguments": 6,
+      "covers": [
+        "bible+tripitaka+tao -> bible+quran+tripitaka+tao"
+      ],
+      "pair_focus": [
+        "bible|quran",
+        "bible|tripitaka",
+        "bible|tao",
+        "quran|tripitaka",
+        "quran|tao",
+        "tripitaka|tao"
+      ],
+      "cost": "Seo-ah must forgive what cannot be forgiven. Han Yul becomes more of a sign and less of a person."
+    },
+    {
+      "number": 9,
+      "file": "09-the-second-eye.md",
+      "title": "The Second Eye",
+      "status": "planned",
+      "active_subset_id": "bible+quran+tripitaka+gita+avesta+edda+popol+tao",
+      "mentioned_subset_id": "bible+quran+tripitaka+gita+avesta+edda+popol+tao",
+      "active_rank": 8,
+      "active_arguments": 28,
+      "covers": [
+        "bible+quran+tripitaka+gita+tao -> bible+quran+tripitaka+gita+avesta+tao",
+        "bible+quran+tripitaka+gita+avesta+tao -> bible+quran+tripitaka+gita+avesta+edda+tao",
+        "bible+quran+tripitaka+gita+avesta+edda+tao -> bible+quran+tripitaka+gita+avesta+edda+popol+tao"
+      ],
+      "pair_focus": [
+        "bible|tao",
+        "quran|tao",
+        "tripitaka|tao",
+        "gita|tao",
+        "avesta|tao",
+        "edda|tao",
+        "popol|tao",
+        "avesta|popol"
+      ],
+      "cost": "Han Yul loses the word I. The margin is almost full."
+    },
+    {
+      "number": 10,
+      "file": "10-the-unnamed-throne.md",
+      "title": "The Unnamed Throne",
+      "status": "planned",
+      "active_subset_id": "tao",
+      "mentioned_subset_id": "bible+quran+tripitaka+gita+avesta+edda+popol+tao",
+      "active_rank": 1,
+      "active_arguments": 0,
+      "covers": [
+        "tao -> empty"
+      ],
+      "pair_focus": [],
+      "cost": "He does not get to own even the title of Guest. The margin is left blank."
+    }
+  ]
+}

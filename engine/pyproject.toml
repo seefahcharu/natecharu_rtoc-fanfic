@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cosmology-poetry"
+version = "0.1.0"
+description = "Compile a cosmology into constrained poetry, with a critic and a quality-diversity shelf."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "jinja2>=3.1.6",
+  "cmudict>=1.1.3",
+  "pronouncing>=0.3.0",
+  "typer>=0.29.3",
+  "rich>=15.0.0",
+]
+
+[project.optional-dependencies]
+qd = ["ribs>=0.12.2"]
+dev = ["pytest>=9.2.0"]
+
+[project.scripts]
+mythos = "mythos.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["mythos*"]
+
+[tool.setuptools.package-data]
+mythos = ["templates/*.j2"]

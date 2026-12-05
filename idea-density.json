@@ -1,0 +1,1395 @@
+{
+  "title": "RToC Idea Density Sample",
+  "method": "Deterministic local heuristic. Active books are detected from carrier presence or a cluster of distinctive terms; mentioned books also include index references. The active subset gives C(k,2) active arguments and 8-k adjacent covers. Dormant arguments are mentioned arguments minus active arguments. Hidden load = mentioned arguments + outgoing covers + unique concepts + 2*anchors. Idea score weights active book coverage 20, active argument coverage 20, mention coverage 10, anchor quality 15, concept density 20, and subtraction density 15.",
+  "chapters": [
+    {
+      "file": "02-the-man-upstairs.md",
+      "title": "Chapter Two — The Man Upstairs",
+      "words": 3780,
+      "content_words": 1690,
+      "unique_content_words": 742,
+      "lexical_diversity": 0.439,
+      "books": [
+        "bible",
+        "quran",
+        "tripitaka",
+        "gita",
+        "avesta",
+        "edda",
+        "popol",
+        "tao"
+      ],
+      "book_labels": [
+        "The Bible",
+        "The Quran",
+        "The Tripitaka",
+        "The Bhagavad Gita",
+        "The Avesta",
+        "The Poetic Edda",
+        "The Popol Vuh",
+        "The Tao Te Ching"
+      ],
+      "mentioned_books": [
+        "bible",
+        "quran",
+        "tripitaka",
+        "gita",
+        "avesta",
+        "edda",
+        "popol",
+        "tao"
+      ],
+      "mentioned_book_labels": [
+        "The Bible",
+        "The Quran",
+        "The Tripitaka",
+        "The Bhagavad Gita",
+        "The Avesta",
+        "The Poetic Edda",
+        "The Popol Vuh",
+        "The Tao Te Ching"
+      ],
+      "book_scores": {
+        "bible": {
+          "score": 42,
+          "active": true,
+          "mentioned": true,
+          "carrier_hits": 6,
+          "carrier_terms": {
+            "baek seo-ah": 3,
+            "seo-ah": 3
+          },
+          "terms": [
+            "angel",
+            "bible",
+            "exodus",
+            "god",
+            "hospice",
+            "mercy",
+            "pray",
+            "seo-ah",
+            "word"
+          ]
+        },
+        "quran": {
+          "score": 20,
+          "active": true,
+          "mentioned": true,
+          "carrier_hits": 3,
+          "carrier_terms": {
+            "yusuf kim": 1,
+            "yusuf": 2
+          },
+          "terms": [
+            "allah",
+            "mercy",
+            "recitation",
+            "surah",
+            "yusuf"
+          ]
+        },
+        "tripitaka": {
+          "score": 27,
+          "active": true,
+          "mentioned": true,
+          "carrier_hits": 2,
+          "carrier_terms": {
+            "ven. beop-jin": 1,
+            "beop-jin": 1
+          },
+          "terms": [
+            "beop-jin",
+            "bowl",
+            "buddha",
+            "emptiness",
+            "empty",
+            "monk",
+            "self",
+            "sutra"
+          ]
+        },
+        "gita": {
+          "score": 4,
+          "active": true,
+          "mentioned": true,
+          "carrier_hits": 2,
+          "carrier_terms": {
+            "priya seo": 1,
+            "priya": 1
+          },
+          "terms": [
+            "action",
+            "fruits",
+            "priya"
+          ]
+        },
+        "avesta": {
+          "score": 12,
+          "active": true,
+          "mentioned": true,
+          "carrier_hits": 2,
+          "carrier_terms": {
+            "farah mun": 1,
+            "farah": 1
+          },
+          "terms": [
+            "farah",
+            "fire",
+            "fire temple",
+            "flame",
+            "lie",
+            "truth"
+          ]
+        },
+        "edda": {
+          "score": 4,
+          "active": true,
+          "mentioned": true,
+          "carrier_hits": 2,
+          "carrier_terms": {
+            "ragnar han": 1,
+            "ragnar": 1
+          },
+          "terms": [
+            "kinsmen",
+            "ragnar",
+            "rune"
+          ]
+        },
+        "popol": {
+          "score": 12,
+          "active": true,
+          "mentioned": true,
+          "carrier_hits": 2,
+          "carrier_terms": {
+            "mina ixchel": 1,
+            "mina": 1
+          },
+          "terms": [
+            "ixchel",
+            "maize",
+            "mina",
+            "quiché",
+            "story"
+          ]
+        },
+        "tao": {
+          "score": 132,
+          "active": true,
+          "mentioned": true,
+          "carrier_hits": 35,
+          "carrier_terms": {
+            "han yul": 35
+          },
+          "terms": [
+            "guest",
+            "han yul",
+            "name",
+            "nothing",
+            "subtract",
+            "tao",
+            "the way"
+          ]
+        }
+      },
+      "subset_id": "bible+quran+tripitaka+gita+avesta+edda+popol+tao",
+      "active_subset_id": "bible+quran+tripitaka+gita+avesta+edda+popol+tao",
+      "jurisdiction": "The Total Library",
+      "rank": 8,
+      "active_rank": 8,
+      "mentioned_subset_id": "bible+quran+tripitaka+gita+avesta+edda+popol+tao",
+      "mentioned_jurisdiction": "The Total Library",
+      "mentioned_rank": 8,
+      "state": "Reality is being addressed, recited, emptied, acted upon, separated, doomed, retold, and subtracted at once.",
+      "governing_question": "Buddhist emptiness ends suffering; Tao emptiness makes room.",
+      "latent_arguments": 28,
+      "active_arguments": 28,
+      "mentioned_arguments": 28,
+      "dormant_arguments": 0,
+      "outgoing_covers": 0,
+      "anchors": [
+        "Exodus 3:14",
+        "Dhammapada 5",
+        "*a hymn in the Owner's voice, from the margins of her Bible*",
+        "*a witness-verse from the Silent Order*",
+        "*the prophet's verse, as the waystation first heard it*",
+        "*a verse in the king's voice, recited when a label is wet*"
+      ],
+      "anchor_count": 6,
+      "concepts": [
+        "action",
+        "allah",
+        "angel",
+        "beop-jin",
+        "bible",
+        "bowl",
+        "buddha",
+        "emptiness",
+        "empty",
+        "exodus",
+        "farah",
+        "fire",
+        "fire temple",
+        "flame",
+        "fruits",
+        "god",
+        "guest",
+        "han yul",
+        "hospice",
+        "ixchel",
+        "kinsmen",
+        "lie",
+        "maize",
+        "mercy",
+        "mina",
+        "monk",
+        "name",
+        "nothing",
+        "pray",
+        "priya",
+        "quiché",
+        "ragnar",
+        "recitation",
+        "rune",
+        "self",
+        "seo-ah",
+        "story",
+        "subtract",
+        "surah",
+        "sutra",
+        "tao",
+        "the way",
+        "truth",
+        "word",
+        "yusuf"
+      ],
+      "concept_count": 45,
+      "surface_density_per_1000": 11.9,
+      "hidden_load": 85,
+      "hidden_density_per_1000": 22.49,
+      "subtraction_hits": 10,
+      "questions": 11,
+      "idea_score": 77.83,
+      "sample": "I was running out of names.” In a room full of maize and dust, Mina Ixchel was grinding corn."
+    },
+    {
+      "file": "05-the-city-that-was-not-named.md",
+      "title": "Chapter Five — The City That Was Not Named",
+      "words": 5285,
+      "content_words": 2273,
+      "unique_content_words": 763,
+      "lexical_diversity": 0.336,
+      "books": [
+        "bible",
+        "quran",
+        "tripitaka",
+        "gita",
+        "avesta",
+        "edda",
+        "popol",
+        "tao"
+      ],
+      "book_labels": [
+        "The Bible",
+        "The Quran",
+        "The Tripitaka",
+        "The Bhagavad Gita",
+        "The Avesta",
+        "The Poetic Edda",
+        "The Popol Vuh",
+        "The Tao Te Ching"
+      ],
+      "mentioned_books": [
+        "bible",
+        "quran",
+        "tripitaka",
+        "gita",
+        "avesta",
+        "edda",
+        "popol",
+        "tao"
+      ],
+      "mentioned_book_labels": [
+        "The Bible",
+        "The Quran",
+        "The Tripitaka",
+        "The Bhagavad Gita",
+        "The Avesta",
+        "The Poetic Edda",
+        "The Popol Vuh",
+        "The Tao Te Ching"
+      ],
+      "book_scores": {
+        "bible": {
+          "score": 56,
+          "active": true,
+          "mentioned": true,
+          "carrier_hits": 15,
+          "carrier_terms": {
+            "seo-ah": 15
+          },
+          "terms": [
+            "bible",
+            "forgive",
+            "forgiveness",
+            "god",
+            "hospice",
+            "mercy",
+            "prayer",
+            "seo-ah",
+            "word"
+          ]
+        },
+        "quran": {
+          "score": 46,
+          "active": true,
+          "mentioned": true,
+          "carrier_hits": 9,
+          "carrier_terms": {
+            "yusuf": 9
+          },
+          "terms": [
+            "allah",
+            "mercy",
+            "mosque",
+            "muslim",
+            "recitation",
+            "surah",
+            "yusuf"
+          ]
+        },
+        "tripitaka": {
+          "score": 48,
+          "active": true,
+          "mentioned": true,
+          "carrier_hits": 19,
+          "carrier_terms": {
+            "beop-jin": 19
+          },
+          "terms": [
+            "beop-jin",
+            "bowl",
+            "emptiness",
+            "empty",
+            "self"
+          ]
+        },
+        "gita": {
+          "score": 27,
+          "active": true,
+          "mentioned": true,
+          "carrier_hits": 13,
+          "carrier_terms": {
+            "priya seo": 1,
+            "priya": 12
+          },
+          "terms": [
+            "duty",
+            "priya"
+          ]
+        },
+        "avesta": {
+          "score": 53,
+          "active": true,
+          "mentioned": true,
+          "carrier_hits": 10,
+          "carrier_terms": {
+            "farah": 10
+          },
+          "terms": [
+            "burn",
+            "farah",
+            "fire",
+            "fire temple",
+            "flame",
+            "lie",
+            "purity",
+            "truth"
+          ]
+        },
+        "edda": {
+          "score": 33,
+          "active": true,
+          "mentioned": true,
+          "carrier_hits": 12,
+          "carrier_terms": {
+            "ragnar han": 1,
+            "ragnar": 11
+          },
+          "terms": [
+            "doom",
+            "fate",
+            "ragnar",
+            "rune"
+          ]
+        },
+        "popol": {
+          "score": 41,
+          "active": true,
+          "mentioned": true,
+          "carrier_hits": 8,
+          "carrier_terms": {
+            "mina ixchel": 1,
+            "mina": 7
+          },
+          "terms": [
+            "character",
+            "ixchel",
+            "maize",
+            "mina",
+            "story"
+          ]
+        },
+        "tao": {
+          "score": 133,
+          "active": true,
+          "mentioned": true,
+          "carrier_hits": 36,
+          "carrier_terms": {
+            "han yul": 36
+          },
+          "terms": [
+            "han yul",
+            "margin",
+            "name",
+            "nothing",
+            "subtract",
+            "tao",
+            "tao te ching",
+            "the way",
+            "translator"
+          ]
+        }
+      },
+      "subset_id": "bible+quran+tripitaka+gita+avesta+edda+popol+tao",
+      "active_subset_id": "bible+quran+tripitaka+gita+avesta+edda+popol+tao",
+      "jurisdiction": "The Total Library",
+      "rank": 8,
+      "active_rank": 8,
+      "mentioned_subset_id": "bible+quran+tripitaka+gita+avesta+edda+popol+tao",
+      "mentioned_jurisdiction": "The Total Library",
+      "mentioned_rank": 8,
+      "state": "Reality is being addressed, recited, emptied, acted upon, separated, doomed, retold, and subtracted at once.",
+      "governing_question": "Buddhist emptiness ends suffering; Tao emptiness makes room.",
+      "latent_arguments": 28,
+      "active_arguments": 28,
+      "mentioned_arguments": 28,
+      "dormant_arguments": 0,
+      "outgoing_covers": 0,
+      "anchors": [
+        "Jonah 4:11",
+        "Tao Te Ching, chapter 5"
+      ],
+      "anchor_count": 2,
+      "concepts": [
+        "allah",
+        "beop-jin",
+        "bible",
+        "bowl",
+        "burn",
+        "character",
+        "doom",
+        "duty",
+        "emptiness",
+        "empty",
+        "farah",
+        "fate",
+        "fire",
+        "fire temple",
+        "flame",
+        "forgive",
+        "forgiveness",
+        "god",
+        "han yul",
+        "hospice",
+        "ixchel",
+        "lie",
+        "maize",
+        "margin",
+        "mercy",
+        "mina",
+        "mosque",
+        "muslim",
+        "name",
+        "nothing",
+        "prayer",
+        "priya",
+        "purity",
+        "ragnar",
+        "recitation",
+        "rune",
+        "self",
+        "seo-ah",
+        "story",
+        "subtract",
+        "surah",
+        "tao",
+        "tao te ching",
+        "the way",
+        "translator",
+        "truth",
+        "word",
+        "yusuf"
+      ],
+      "concept_count": 48,
+      "surface_density_per_1000": 9.08,
+      "hidden_load": 80,
+      "hidden_density_per_1000": 15.14,
+      "subtraction_hits": 21,
+      "questions": 39,
+      "idea_score": 69.73,
+      "sample": "Han Yul went in through the hospice door because he could hear Seo-ah's voice."
+    },
+    {
+      "file": "04-the-assembly-of-no-self.md",
+      "title": "Chapter Four — The Assembly of No-Self",
+      "words": 4309,
+      "content_words": 1934,
+      "unique_content_words": 704,
+      "lexical_diversity": 0.364,
+      "books": [
+        "bible",
+        "quran",
+        "tripitaka",
+        "gita",
+        "avesta",
+        "edda",
+        "popol",
+        "tao"
+      ],
+      "book_labels": [
+        "The Bible",
+        "The Quran",
+        "The Tripitaka",
+        "The Bhagavad Gita",
+        "The Avesta",
+        "The Poetic Edda",
+        "The Popol Vuh",
+        "The Tao Te Ching"
+      ],
+      "mentioned_books": [
+        "bible",
+        "quran",
+        "tripitaka",
+        "gita",
+        "avesta",
+        "edda",
+        "popol",
+        "tao"
+      ],
+      "mentioned_book_labels": [
+        "The Bible",
+        "The Quran",
+        "The Tripitaka",
+        "The Bhagavad Gita",
+        "The Avesta",
+        "The Poetic Edda",
+        "The Popol Vuh",
+        "The Tao Te Ching"
+      ],
+      "book_scores": {
+        "bible": {
+          "score": 40,
+          "active": true,
+          "mentioned": true,
+          "carrier_hits": 8,
+          "carrier_terms": {
+            "baek seo-ah": 1,
+            "seo-ah": 7
+          },
+          "terms": [
+            "bible",
+            "forgive",
+            "mercy",
+            "pray",
+            "seo-ah",
+            "word"
+          ]
+        },
+        "quran": {
+          "score": 29,
+          "active": true,
+          "mentioned": true,
+          "carrier_hits": 6,
+          "carrier_terms": {
+            "yusuf kim": 1,
+            "yusuf": 5
+          },
+          "terms": [
+            "allah",
+            "mercy",
+            "mosque",
+            "recitation",
+            "recite",
+            "yusuf"
+          ]
+        },
+        "tripitaka": {
+          "score": 160,
+          "active": true,
+          "mentioned": true,
+          "carrier_hits": 48,
+          "carrier_terms": {
+            "ven. beop-jin": 2,
+            "beop-jin": 46
+          },
+          "terms": [
+            "abbot",
+            "beop-jin",
+            "bowl",
+            "compassion",
+            "emptiness",
+            "empty",
+            "heart sutra",
+            "monk",
+            "no-self",
+            "self",
+            "sutra",
+            "tripitaka"
+          ]
+        },
+        "gita": {
+          "score": 18,
+          "active": true,
+          "mentioned": true,
+          "carrier_hits": 7,
+          "carrier_terms": {
+            "priya seo": 1,
+            "priya": 6
+          },
+          "terms": [
+            "action",
+            "duty",
+            "field",
+            "fruits",
+            "priya"
+          ]
+        },
+        "avesta": {
+          "score": 36,
+          "active": true,
+          "mentioned": true,
+          "carrier_hits": 6,
+          "carrier_terms": {
+            "farah mun": 1,
+            "farah": 5
+          },
+          "terms": [
+            "burn",
+            "farah",
+            "fire",
+            "fire temple",
+            "flame",
+            "lie",
+            "truth"
+          ]
+        },
+        "edda": {
+          "score": 18,
+          "active": true,
+          "mentioned": true,
+          "carrier_hits": 7,
+          "carrier_terms": {
+            "ragnar han": 1,
+            "ragnar": 6
+          },
+          "terms": [
+            "doom",
+            "kinsmen",
+            "ragnar",
+            "rune"
+          ]
+        },
+        "popol": {
+          "score": 43,
+          "active": true,
+          "mentioned": true,
+          "carrier_hits": 7,
+          "carrier_terms": {
+            "mina ixchel": 1,
+            "mina": 6
+          },
+          "terms": [
+            "ixchel",
+            "maize",
+            "mina",
+            "quiché",
+            "story"
+          ]
+        },
+        "tao": {
+          "score": 105,
+          "active": true,
+          "mentioned": true,
+          "carrier_hits": 33,
+          "carrier_terms": {
+            "han yul": 33
+          },
+          "terms": [
+            "han yul",
+            "margin",
+            "name",
+            "nothing",
+            "tao",
+            "the way",
+            "translator"
+          ]
+        }
+      },
+      "subset_id": "bible+quran+tripitaka+gita+avesta+edda+popol+tao",
+      "active_subset_id": "bible+quran+tripitaka+gita+avesta+edda+popol+tao",
+      "jurisdiction": "The Total Library",
+      "rank": 8,
+      "active_rank": 8,
+      "mentioned_subset_id": "bible+quran+tripitaka+gita+avesta+edda+popol+tao",
+      "mentioned_jurisdiction": "The Total Library",
+      "mentioned_rank": 8,
+      "state": "Reality is being addressed, recited, emptied, acted upon, separated, doomed, retold, and subtracted at once.",
+      "governing_question": "Buddhist emptiness ends suffering; Tao emptiness makes room.",
+      "latent_arguments": 28,
+      "active_arguments": 28,
+      "mentioned_arguments": 28,
+      "dormant_arguments": 0,
+      "outgoing_covers": 0,
+      "anchors": [
+        "Heart Sutra",
+        "Anattalakkhana Sutta (SN 22:59)"
+      ],
+      "anchor_count": 2,
+      "concepts": [
+        "abbot",
+        "action",
+        "allah",
+        "beop-jin",
+        "bible",
+        "bowl",
+        "burn",
+        "compassion",
+        "doom",
+        "duty",
+        "emptiness",
+        "empty",
+        "farah",
+        "field",
+        "fire",
+        "fire temple",
+        "flame",
+        "forgive",
+        "fruits",
+        "han yul",
+        "heart sutra",
+        "ixchel",
+        "kinsmen",
+        "lie",
+        "maize",
+        "margin",
+        "mercy",
+        "mina",
+        "monk",
+        "mosque",
+        "name",
+        "no-self",
+        "nothing",
+        "pray",
+        "priya",
+        "quiché",
+        "ragnar",
+        "recitation",
+        "recite",
+        "rune",
+        "self",
+        "seo-ah",
+        "story",
+        "sutra",
+        "tao",
+        "the way",
+        "translator",
+        "tripitaka",
+        "truth",
+        "word",
+        "yusuf"
+      ],
+      "concept_count": 51,
+      "surface_density_per_1000": 11.84,
+      "hidden_load": 83,
+      "hidden_density_per_1000": 19.26,
+      "subtraction_hits": 8,
+      "questions": 21,
+      "idea_score": 69.29,
+      "sample": "Mina Ixchel had a basket of maize at her feet and was shelling it with her thumbs."
+    },
+    {
+      "file": "06-the-previous-one.md",
+      "title": "Chapter Six — The Previous One",
+      "words": 3297,
+      "content_words": 1325,
+      "unique_content_words": 479,
+      "lexical_diversity": 0.362,
+      "books": [
+        "bible",
+        "edda",
+        "tao"
+      ],
+      "book_labels": [
+        "The Bible",
+        "The Poetic Edda",
+        "The Tao Te Ching"
+      ],
+      "mentioned_books": [
+        "bible",
+        "tripitaka",
+        "gita",
+        "edda",
+        "popol",
+        "tao"
+      ],
+      "mentioned_book_labels": [
+        "The Bible",
+        "The Tripitaka",
+        "The Bhagavad Gita",
+        "The Poetic Edda",
+        "The Popol Vuh",
+        "The Tao Te Ching"
+      ],
+      "book_scores": {
+        "bible": {
+          "score": 24,
+          "active": true,
+          "mentioned": true,
+          "carrier_hits": 7,
+          "carrier_terms": {
+            "seo-ah": 7
+          },
+          "terms": [
+            "bible",
+            "hospice",
+            "seo-ah",
+            "word"
+          ]
+        },
+        "quran": {
+          "score": 0,
+          "active": false,
+          "mentioned": false,
+          "carrier_hits": 0,
+          "carrier_terms": {},
+          "terms": []
+        },
+        "tripitaka": {
+          "score": 2,
+          "active": false,
+          "mentioned": true,
+          "carrier_hits": 0,
+          "carrier_terms": {},
+          "terms": [
+            "empty"
+          ]
+        },
+        "gita": {
+          "score": 1,
+          "active": false,
+          "mentioned": true,
+          "carrier_hits": 0,
+          "carrier_terms": {},
+          "terms": [
+            "fruits"
+          ]
+        },
+        "avesta": {
+          "score": 0,
+          "active": false,
+          "mentioned": false,
+          "carrier_hits": 0,
+          "carrier_terms": {},
+          "terms": []
+        },
+        "edda": {
+          "score": 69,
+          "active": true,
+          "mentioned": true,
+          "carrier_hits": 8,
+          "carrier_terms": {
+            "ragnar": 8
+          },
+          "terms": [
+            "doom",
+            "fate",
+            "ragnar",
+            "rune",
+            "rune-carver"
+          ]
+        },
+        "popol": {
+          "score": 6,
+          "active": false,
+          "mentioned": true,
+          "carrier_hits": 0,
+          "carrier_terms": {},
+          "terms": [
+            "story"
+          ]
+        },
+        "tao": {
+          "score": 72,
+          "active": true,
+          "mentioned": true,
+          "carrier_hits": 15,
+          "carrier_terms": {
+            "han yul": 15
+          },
+          "terms": [
+            "han yul",
+            "margin",
+            "name",
+            "nothing",
+            "subtract",
+            "subtraction",
+            "tao",
+            "tao te ching",
+            "the way"
+          ]
+        }
+      },
+      "subset_id": "bible+edda+tao",
+      "active_subset_id": "bible+edda+tao",
+      "jurisdiction": "The 3-Book Council: Bible, Edda, and Tao",
+      "rank": 3,
+      "active_rank": 3,
+      "mentioned_subset_id": "bible+tripitaka+gita+edda+popol+tao",
+      "mentioned_jurisdiction": "The 6-Book Council: Bible, Tripitaka, Gita, Edda, Popol Vuh, and Tao",
+      "mentioned_rank": 6,
+      "state": "Reality is being addressed, doomed, and subtracted at once.",
+      "governing_question": "Is the ultimate a Person or a way?",
+      "latent_arguments": 3,
+      "active_arguments": 3,
+      "mentioned_arguments": 15,
+      "dormant_arguments": 12,
+      "outgoing_covers": 5,
+      "anchors": [
+        "Ecclesiastes 1:11",
+        "Tao Te Ching, chapter 17"
+      ],
+      "anchor_count": 2,
+      "concepts": [
+        "bible",
+        "doom",
+        "empty",
+        "fate",
+        "fruits",
+        "han yul",
+        "hospice",
+        "margin",
+        "name",
+        "nothing",
+        "ragnar",
+        "rune",
+        "rune-carver",
+        "seo-ah",
+        "story",
+        "subtract",
+        "subtraction",
+        "tao",
+        "tao te ching",
+        "the way",
+        "word"
+      ],
+      "concept_count": 21,
+      "surface_density_per_1000": 6.37,
+      "hidden_load": 45,
+      "hidden_density_per_1000": 13.65,
+      "subtraction_hits": 19,
+      "questions": 17,
+      "idea_score": 36.94,
+      "sample": "It went into Han Yul's chest, under the ribs, where the book kept its margin."
+    },
+    {
+      "file": "03-the-still-small-voice.md",
+      "title": "Chapter Three — The Still Small Voice",
+      "words": 2417,
+      "content_words": 1101,
+      "unique_content_words": 493,
+      "lexical_diversity": 0.448,
+      "books": [
+        "bible",
+        "tripitaka",
+        "tao"
+      ],
+      "book_labels": [
+        "The Bible",
+        "The Tripitaka",
+        "The Tao Te Ching"
+      ],
+      "mentioned_books": [
+        "bible",
+        "tripitaka",
+        "gita",
+        "avesta",
+        "tao"
+      ],
+      "mentioned_book_labels": [
+        "The Bible",
+        "The Tripitaka",
+        "The Bhagavad Gita",
+        "The Avesta",
+        "The Tao Te Ching"
+      ],
+      "book_scores": {
+        "bible": {
+          "score": 49,
+          "active": true,
+          "mentioned": true,
+          "carrier_hits": 13,
+          "carrier_terms": {
+            "seo-ah": 13
+          },
+          "terms": [
+            "1 kings",
+            "bible",
+            "god",
+            "lord",
+            "psalm",
+            "seo-ah",
+            "word"
+          ]
+        },
+        "quran": {
+          "score": 0,
+          "active": false,
+          "mentioned": false,
+          "carrier_hits": 0,
+          "carrier_terms": {},
+          "terms": []
+        },
+        "tripitaka": {
+          "score": 17,
+          "active": true,
+          "mentioned": true,
+          "carrier_hits": 7,
+          "carrier_terms": {
+            "beop-jin": 7
+          },
+          "terms": [
+            "beop-jin",
+            "empty",
+            "suffering"
+          ]
+        },
+        "gita": {
+          "score": 4,
+          "active": false,
+          "mentioned": true,
+          "carrier_hits": 0,
+          "carrier_terms": {},
+          "terms": [
+            "action",
+            "field"
+          ]
+        },
+        "avesta": {
+          "score": 5,
+          "active": false,
+          "mentioned": true,
+          "carrier_hits": 0,
+          "carrier_terms": {},
+          "terms": [
+            "fire",
+            "lie"
+          ]
+        },
+        "edda": {
+          "score": 0,
+          "active": false,
+          "mentioned": false,
+          "carrier_hits": 0,
+          "carrier_terms": {},
+          "terms": []
+        },
+        "popol": {
+          "score": 0,
+          "active": false,
+          "mentioned": false,
+          "carrier_hits": 0,
+          "carrier_terms": {},
+          "terms": []
+        },
+        "tao": {
+          "score": 75,
+          "active": true,
+          "mentioned": true,
+          "carrier_hits": 20,
+          "carrier_terms": {
+            "han yul": 20
+          },
+          "terms": [
+            "guest",
+            "han yul",
+            "name",
+            "nameless",
+            "tao",
+            "the way",
+            "translator",
+            "vessel"
+          ]
+        }
+      },
+      "subset_id": "bible+tripitaka+tao",
+      "active_subset_id": "bible+tripitaka+tao",
+      "jurisdiction": "The 3-Book Council: Bible, Tripitaka, and Tao",
+      "rank": 3,
+      "active_rank": 3,
+      "mentioned_subset_id": "bible+tripitaka+gita+avesta+tao",
+      "mentioned_jurisdiction": "The 5-Book Council: Bible, Tripitaka, Gita, Avesta, and Tao",
+      "mentioned_rank": 5,
+      "state": "Reality is being addressed, emptied, and subtracted at once.",
+      "governing_question": "Buddhist emptiness ends suffering; Tao emptiness makes room.",
+      "latent_arguments": 3,
+      "active_arguments": 3,
+      "mentioned_arguments": 10,
+      "dormant_arguments": 7,
+      "outgoing_covers": 5,
+      "anchors": [
+        "1 Kings 19:11–12",
+        "Psalm 46:10"
+      ],
+      "anchor_count": 2,
+      "concepts": [
+        "1 kings",
+        "action",
+        "beop-jin",
+        "bible",
+        "empty",
+        "field",
+        "fire",
+        "god",
+        "guest",
+        "han yul",
+        "lie",
+        "lord",
+        "name",
+        "nameless",
+        "psalm",
+        "seo-ah",
+        "suffering",
+        "tao",
+        "the way",
+        "translator",
+        "vessel",
+        "word"
+      ],
+      "concept_count": 22,
+      "surface_density_per_1000": 9.1,
+      "hidden_load": 41,
+      "hidden_density_per_1000": 16.96,
+      "subtraction_hits": 11,
+      "questions": 16,
+      "idea_score": 36.36,
+      "sample": "Translate.\" \"It said no.\" \"That's all?\" \"That's all.\" Beop-jin said, \"A no is a name.\" Seo-ah said, \"A no is a person.\" The book under Han Yul's ribs turned a page."
+    },
+    {
+      "file": "01-the-book-in-the-ribs.md",
+      "title": "Chapter One — The Book in the Ribs",
+      "words": 2600,
+      "content_words": 1192,
+      "unique_content_words": 615,
+      "lexical_diversity": 0.516,
+      "books": [
+        "tao"
+      ],
+      "book_labels": [
+        "The Tao Te Ching"
+      ],
+      "mentioned_books": [
+        "bible",
+        "quran",
+        "tripitaka",
+        "gita",
+        "avesta",
+        "edda",
+        "popol",
+        "tao"
+      ],
+      "mentioned_book_labels": [
+        "The Bible",
+        "The Quran",
+        "The Tripitaka",
+        "The Bhagavad Gita",
+        "The Avesta",
+        "The Poetic Edda",
+        "The Popol Vuh",
+        "The Tao Te Ching"
+      ],
+      "book_scores": {
+        "bible": {
+          "score": 13,
+          "active": false,
+          "mentioned": true,
+          "carrier_hits": 0,
+          "carrier_terms": {},
+          "terms": [
+            "bible",
+            "god",
+            "hospice",
+            "word"
+          ]
+        },
+        "quran": {
+          "score": 10,
+          "active": false,
+          "mentioned": true,
+          "carrier_hits": 0,
+          "carrier_terms": {},
+          "terms": [
+            "muslim",
+            "quran",
+            "recitation"
+          ]
+        },
+        "tripitaka": {
+          "score": 14,
+          "active": false,
+          "mentioned": true,
+          "carrier_hits": 0,
+          "carrier_terms": {},
+          "terms": [
+            "buddha",
+            "empty",
+            "monk",
+            "self",
+            "sutra",
+            "tripitaka"
+          ]
+        },
+        "gita": {
+          "score": 6,
+          "active": false,
+          "mentioned": true,
+          "carrier_hits": 0,
+          "carrier_terms": {},
+          "terms": [
+            "field",
+            "gita"
+          ]
+        },
+        "avesta": {
+          "score": 5,
+          "active": false,
+          "mentioned": true,
+          "carrier_hits": 0,
+          "carrier_terms": {},
+          "terms": [
+            "avesta",
+            "fire"
+          ]
+        },
+        "edda": {
+          "score": 8,
+          "active": false,
+          "mentioned": true,
+          "carrier_hits": 0,
+          "carrier_terms": {},
+          "terms": [
+            "edda",
+            "fate"
+          ]
+        },
+        "popol": {
+          "score": 9,
+          "active": false,
+          "mentioned": true,
+          "carrier_hits": 0,
+          "carrier_terms": {},
+          "terms": [
+            "popol",
+            "story",
+            "vuh"
+          ]
+        },
+        "tao": {
+          "score": 118,
+          "active": true,
+          "mentioned": true,
+          "carrier_hits": 26,
+          "carrier_terms": {
+            "han yul": 26
+          },
+          "terms": [
+            "guest",
+            "han yul",
+            "margin",
+            "name",
+            "nameless",
+            "tao",
+            "tao te ching",
+            "the way",
+            "translation",
+            "translator",
+            "vessel"
+          ]
+        }
+      },
+      "subset_id": "tao",
+      "active_subset_id": "tao",
+      "jurisdiction": "The Tao Alone",
+      "rank": 1,
+      "active_rank": 1,
+      "mentioned_subset_id": "bible+quran+tripitaka+gita+avesta+edda+popol+tao",
+      "mentioned_jurisdiction": "The Total Library",
+      "mentioned_rank": 8,
+      "state": "Reality is being subtracted: the name is in question.",
+      "governing_question": "What remains when the name is removed?",
+      "latent_arguments": 0,
+      "active_arguments": 0,
+      "mentioned_arguments": 28,
+      "dormant_arguments": 28,
+      "outgoing_covers": 7,
+      "anchors": [
+        "Tao Te Ching, chapter 1",
+        "*a fragment the Eighth Book kept in its margin, in the Tourist's voice*"
+      ],
+      "anchor_count": 2,
+      "concepts": [
+        "avesta",
+        "bible",
+        "buddha",
+        "edda",
+        "empty",
+        "fate",
+        "field",
+        "fire",
+        "gita",
+        "god",
+        "guest",
+        "han yul",
+        "hospice",
+        "margin",
+        "monk",
+        "muslim",
+        "name",
+        "nameless",
+        "popol",
+        "quran",
+        "recitation",
+        "self",
+        "story",
+        "sutra",
+        "tao",
+        "tao te ching",
+        "the way",
+        "translation",
+        "translator",
+        "tripitaka",
+        "vessel",
+        "vuh",
+        "word"
+      ],
+      "concept_count": 33,
+      "surface_density_per_1000": 12.69,
+      "hidden_load": 72,
+      "hidden_density_per_1000": 27.69,
+      "subtraction_hits": 8,
+      "questions": 13,
+      "idea_score": 34.0,
+      "sample": "The Quran's recitation does not argue with the Tao; it makes the Tao's words feel like a translation of something that was already said better."
+    }
+  ]
+}

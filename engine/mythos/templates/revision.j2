@@ -1,0 +1,11 @@
+{{ brief.instruction }}
+
+Draft:
+{{ poem.text }}
+
+Critic score: {{ "%.1f"|format(critique.total) }}/100.
+The critic demands:
+{% for demand in critique.demands %}- {{ demand }}
+{% endfor %}
+Rewrite the draft. Keep the refrain verbatim. Return sixteen lines in four
+quatrains with blank lines between stanzas. Do not explain.
